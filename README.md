@@ -22,4 +22,4 @@ pytest -q tests
 Cada capítulo del libro dice qué programa de este repositorio usa y con qué orden se ejecuta. Las erratas y las actualizaciones se publican aquí.
 
 ## Datos de terceros
-- `datos/CIE_xyz_1931_2deg.csv`: funciones de igualación de color CIE 1931 (observador de 2°), de la Comisión Internacional de la Iluminación (CIE), con licencia CC BY-SA 4.0. El archivo se distribuye sin modificar y conserva su licencia; el resto del repositorio es MIT. Véase `datos/LICENCIA-CIE.md`.
+- `datos/CIE_xyz_1931_2deg.csv`: funciones de igualación de color CIE 1931 (observador de 2°), de la Comisión Internacional de la Iluminación (CIE), con licencia CC BY-SA 4.0. El archivo se distribuye sin modificar y conserva su licencia; el resto del repositorio es MIT. Véase [datos/LICENCIA-CIE.md](datos/LICENCIA-CIE.md).
