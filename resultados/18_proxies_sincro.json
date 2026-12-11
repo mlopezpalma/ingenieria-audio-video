@@ -1,0 +1,34 @@
+{
+ "segundos": 4.0,
+ "ffmpeg": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers",
+ "fuente": "testsrc2=size=1920x1080:rate=25,noise=alls=6:allf=t,format=yuv422p10le",
+ "proxies": {
+  "master_hq": {
+   "bit_rate": 193732504,
+   "bytes": 96867790
+  },
+  "prores_proxy_1080": {
+   "bit_rate": 41032676,
+   "bytes": 20517556,
+   "psnr_y": 37.341492
+  },
+  "prores_proxy_540": {
+   "bit_rate": 10944048,
+   "bytes": 5473222,
+   "psnr_y": 34.615505
+  },
+  "h264_intra_540": {
+   "bit_rate": 2757098,
+   "bytes": 1379747,
+   "psnr_y": 34.97448
+  }
+ },
+ "sincro": {
+  "fs": 48000,
+  "segundos": 12.0,
+  "desfase_real_s": 1.37,
+  "desfase_medido_s": 1.3701458333333334,
+  "error_muestras": 7,
+  "cuadros_25": 34.25364583333334
+ }
+}

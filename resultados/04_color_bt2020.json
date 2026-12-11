@@ -1,0 +1,125 @@
+{
+ "numpy": "2.2.6",
+ "origen": "bt2020",
+ "barras": {
+  "blanco": {
+   "codigos_origen": [
+    721,
+    512,
+    512
+   ],
+   "codigos_709_bien": [
+    721,
+    512,
+    512
+   ],
+   "angulo_bien": null,
+   "modulo_bien": 0.0,
+   "angulo_mal": null,
+   "modulo_mal": 0.0,
+   "de_mal": 6.145302570678915e-14
+  },
+  "amarillo": {
+   "codigos_origen": [
+    682,
+    176,
+    539
+   ],
+   "codigos_709_bien": [
+    666,
+    71,
+    563
+   ],
+   "angulo_bien": 173.4079999791304,
+   "modulo_bien": 0.49582994949942244,
+   "angulo_mal": 175.4057466687336,
+   "modulo_mal": 0.3762087899706066,
+   "de_mal": 35.133633974585734
+  },
+  "cian": {
+   "codigos_origen": [
+    548,
+    606,
+    176
+   ],
+   "codigos_709_bien": [
+    498,
+    638,
+    -114
+   ],
+   "angulo_bien": 281.42137078341773,
+   "modulo_bien": 0.7127152981905246,
+   "angulo_mal": 285.6295955897806,
+   "modulo_mal": 0.3893985849639657,
+   "de_mal": 51.38213753149891
+  },
+  "verde": {
+   "codigos_origen": [
+    509,
+    270,
+    203
+   ],
+   "codigos_709_bien": [
+    445,
+    204,
+    -60
+   ],
+   "angulo_bien": 241.66217498728807,
+   "modulo_bien": 0.7247468496303479,
+   "angulo_mal": 231.9329641759511,
+   "modulo_mal": 0.43804204076804043,
+   "de_mal": 78.03859174215295
+  },
+  "magenta": {
+   "codigos_origen": [
+    276,
+    754,
+    821
+   ],
+   "codigos_709_bien": [
+    138,
+    852,
+    1003
+   ],
+   "angulo_bien": 55.32170575125402,
+   "modulo_bien": 0.6662277585103803,
+   "angulo_mal": 51.932964175951106,
+   "modulo_mal": 0.43804204076804043,
+   "de_mal": 27.679270267889034
+  },
+  "rojo": {
+   "codigos_origen": [
+    237,
+    418,
+    848
+   ],
+   "codigos_709_bien": [
+    95,
+    473,
+    1043
+   ],
+   "angulo_bien": 94.24528503795183,
+   "modulo_bien": 0.5938427001653351,
+   "angulo_mal": 105.6295955897806,
+   "modulo_mal": 0.3893985849639657,
+   "de_mal": 37.87829891734557
+  },
+  "azul": {
+   "codigos_origen": [
+    103,
+    848,
+    485
+   ],
+   "codigos_709_bien": [
+    71,
+    892,
+    415
+   ],
+   "angulo_bien": 345.71727558227724,
+   "modulo_bien": 0.4372516296689915,
+   "angulo_mal": 355.4057466687336,
+   "modulo_mal": 0.3762087899706066,
+   "de_mal": 10.887853784581084
+  }
+ }
+}

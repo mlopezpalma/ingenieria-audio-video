@@ -1,0 +1,695 @@
+{
+ "faster_whisper": "1.2.1",
+ "voz": "Kokoro-82M v1.0, em_alex",
+ "duracion_s": 40.288,
+ "palabras_ref": 106,
+ "ruido": "rosa, semilla 26",
+ "pruebas": [
+  {
+   "modelo": "tiny",
+   "snr_db": null,
+   "hipotesis": "Buenas noches, la tormenta de esta tarde ha dejado más de 40 litros por metro cuadrado en el litoral de Tarragona. Los servicios de emergencia han atendido 120 avisos, la mayoría por calles inundadas y árboles caídos. El tráfico ferroviario entre Barcelona y Valencia sea interrumpido durante dos horas. Pañana el cielo estará despejado con temperaturas máximas de 22 grados. En deportes, el equipo de baloncesto de la ciudad ha ganado su tercer partido consecutivo y ya es segundo en la clasificación. Y terminamos con cultura, el festival de cine documental abre el jueves con una película sobre los pescadores del Delta del Ebro.",
+   "wer": 0.02830188679245283,
+   "wer_sin_cifras": 0.0660377358490566,
+   "S": 2,
+   "D": 1,
+   "I": 0,
+   "N": 106,
+   "cer": 0.0036900369003690036,
+   "errores": [
+    [
+     "D",
+     "se",
+     null
+    ],
+    [
+     "S",
+     "ha",
+     "sea"
+    ],
+    [
+     "S",
+     "mañana",
+     "pañana"
+    ]
+   ]
+  },
+  {
+   "modelo": "tiny",
+   "snr_db": 20,
+   "hipotesis": "Buenas noches, la tormenta de esta tarde ha dejado más de 40 litros por metro cuadrado en el litoral de Tarragona. Los servicios de emergencia han atendido 120 avisos, la mayoría por calles inundadas y árboles caídos. El tráfico ferroviario entre Barcelona y Valencia sea interrumpido durante dos horas. Mayana el cielo estará despejado con temperaturas máximas de 22 grados. En deportes, el equipo de baloncesto de la ciudad ha ganado su tercer partido consecutivo y ya es segundo en la clasificación. Y terminamos con cultura. El festival de cine documental abre el jueves con una película sobre los pescadores del Delta de Lebro.",
+   "wer": 0.04716981132075472,
+   "wer_sin_cifras": 0.08490566037735849,
+   "S": 4,
+   "D": 1,
+   "I": 0,
+   "N": 106,
+   "cer": 0.0036900369003690036,
+   "errores": [
+    [
+     "D",
+     "se",
+     null
+    ],
+    [
+     "S",
+     "ha",
+     "sea"
+    ],
+    [
+     "S",
+     "mañana",
+     "mayana"
+    ],
+    [
+     "S",
+     "del",
+     "de"
+    ],
+    [
+     "S",
+     "ebro",
+     "lebro"
+    ]
+   ]
+  },
+  {
+   "modelo": "tiny",
+   "snr_db": 10,
+   "hipotesis": "Buenas noches, la tormenta de esta tarde ha dejado más de 40 litros por metro cuadrado en el litoral de Tarragona. Los servicios de emergencia han atendido 120 a visos, la mayoría por calles inundadas y árboles caídos. El tráfico ferroviario entre Barcelona y Valencia sea interrompido durante dos horas, mañana el cielo estará despejado con temperaturas máximas de 22 grados. En deportes, el equipo de baloncesto de la ciudad ha ganado su tercer partido consecutivo y ya es segundo en la clasificación y terminamos con cultura. El festival de cine documental abre el jueves con una película sobre los pescadores del Delta del Ego.",
+   "wer": 0.05660377358490566,
+   "wer_sin_cifras": 0.08490566037735849,
+   "S": 4,
+   "D": 1,
+   "I": 1,
+   "N": 106,
+   "cer": 0.007380073800738007,
+   "errores": [
+    [
+     "I",
+     null,
+     "a"
+    ],
+    [
+     "S",
+     "avisos",
+     "visos"
+    ],
+    [
+     "D",
+     "se",
+     null
+    ],
+    [
+     "S",
+     "ha",
+     "sea"
+    ],
+    [
+     "S",
+     "interrumpido",
+     "interrompido"
+    ],
+    [
+     "S",
+     "ebro",
+     "ego"
+    ]
+   ]
+  },
+  {
+   "modelo": "tiny",
+   "snr_db": 5,
+   "hipotesis": "Buenas noches, la tormenta de esta tarde ha dejado más de 40 litros por metro cuadrado en el mitoral de Tarragón. Los servicios de emergencia han atendido 120 a visos, la mayoría por calles inundadas y árboles caídos. El tráfico ferroviario entre Barcelona y Valencia sea interumpido durante dos poras. Mañana el cielo estará despejado, con temperaturas máximas de 22 grados. En deportes, el equipo de baloncesto de la ciudad ha ganado su tercer partido consecutivo y ya es segundo en la clasificación y terminamos con cultura. El festival de cine documental abre el jueves con una película sobre los pescadores del Delta del Emeca.",
+   "wer": 0.08490566037735849,
+   "wer_sin_cifras": 0.11320754716981132,
+   "S": 7,
+   "D": 1,
+   "I": 1,
+   "N": 106,
+   "cer": 0.01845018450184502,
+   "errores": [
+    [
+     "S",
+     "litoral",
+     "mitoral"
+    ],
+    [
+     "S",
+     "tarragona",
+     "tarragón"
+    ],
+    [
+     "I",
+     null,
+     "a"
+    ],
+    [
+     "S",
+     "avisos",
+     "visos"
+    ],
+    [
+     "D",
+     "se",
+     null
+    ],
+    [
+     "S",
+     "ha",
+     "sea"
+    ],
+    [
+     "S",
+     "interrumpido",
+     "interumpido"
+    ],
+    [
+     "S",
+     "horas",
+     "poras"
+    ],
+    [
+     "S",
+     "ebro",
+     "emeca"
+    ]
+   ]
+  },
+  {
+   "modelo": "tiny",
+   "snr_db": 0,
+   "hipotesis": "Buenas noches, la tormenta de esta tarde ha dejado más de 40 minutos con metro cuadrado en el mitoral de tágrafo. Los servicios de emergencia han atendido 120 avisos, la mayoría por calles mundadas y árboles hay. Un tráfico ferroviario entre Barcelona y Valencia sea interuncido durante doscientos. Mañana el cielo estará despejado con temperacuras máximas de 22 grados. En deportes, el equipo de baloncesto de la ciudad ha ganado su tercer partido consecutivo y ya es segundo en la clasificación y terminamos con cultura, el festival de cine documental abre el jueves con una película sobre los pescadores del centro",
+   "wer": 0.1509433962264151,
+   "wer_sin_cifras": 0.18867924528301888,
+   "S": 12,
+   "D": 4,
+   "I": 0,
+   "N": 106,
+   "cer": 0.07380073800738007,
+   "errores": [
+    [
+     "S",
+     "litros",
+     "minutos"
+    ],
+    [
+     "S",
+     "por",
+     "con"
+    ],
+    [
+     "S",
+     "litoral",
+     "mitoral"
+    ],
+    [
+     "S",
+     "tarragona",
+     "tágrafo"
+    ],
+    [
+     "S",
+     "inundadas",
+     "mundadas"
+    ],
+    [
+     "S",
+     "caídos",
+     "hay"
+    ],
+    [
+     "S",
+     "el",
+     "un"
+    ],
+    [
+     "D",
+     "se",
+     null
+    ],
+    [
+     "S",
+     "ha",
+     "sea"
+    ],
+    [
+     "S",
+     "interrumpido",
+     "interuncido"
+    ],
+    [
+     "D",
+     "dos",
+     null
+    ],
+    [
+     "S",
+     "horas",
+     "doscientos"
+    ],
+    [
+     "S",
+     "temperaturas",
+     "temperacuras"
+    ],
+    [
+     "D",
+     "del",
+     null
+    ],
+    [
+     "D",
+     "delta",
+     null
+    ],
+    [
+     "S",
+     "ebro",
+     "centro"
+    ]
+   ]
+  },
+  {
+   "modelo": "tiny",
+   "snr_db": -5,
+   "hipotesis": "Buenas noches, la tormenta de esta tarde ha dejado más de 40 años con este método cuadrado en el programa. Los servicios de emergencia han atendido 120 años, la mayoría por calles montadas y árboles. Un tráfico fecognario entre Barcelona, en Galencia, sea intermintido durante 2 años. Mañana el cielo estará despejado, con temperacuras máxima de 24 años. En deportes el equipo de Balon 6 de la ciudad ha ganado su que ser partido con 7.5 y a ese 1.7. Interminamos con tu tira, el festival de cine documental abre en cueres con una película sobre los que esnavores del centro.",
+   "wer": 0.41509433962264153,
+   "wer_sin_cifras": 0.4528301886792453,
+   "S": 36,
+   "D": 5,
+   "I": 3,
+   "N": 106,
+   "cer": 0.2158671586715867,
+   "errores": [
+    [
+     "I",
+     null,
+     "años"
+    ],
+    [
+     "S",
+     "litros",
+     "con"
+    ],
+    [
+     "S",
+     "por",
+     "este"
+    ],
+    [
+     "S",
+     "metro",
+     "método"
+    ],
+    [
+     "D",
+     "litoral",
+     null
+    ],
+    [
+     "D",
+     "de",
+     null
+    ],
+    [
+     "S",
+     "tarragona",
+     "programa"
+    ],
+    [
+     "S",
+     "avisos",
+     "años"
+    ],
+    [
+     "S",
+     "inundadas",
+     "montadas"
+    ],
+    [
+     "D",
+     "caídos",
+     null
+    ],
+    [
+     "S",
+     "el",
+     "un"
+    ],
+    [
+     "S",
+     "ferroviario",
+     "fecognario"
+    ],
+    [
+     "D",
+     "y",
+     null
+    ],
+    [
+     "S",
+     "valencia",
+     "en"
+    ],
+    [
+     "S",
+     "se",
+     "galencia"
+    ],
+    [
+     "S",
+     "ha",
+     "sea"
+    ],
+    [
+     "S",
+     "interrumpido",
+     "intermintido"
+    ],
+    [
+     "S",
+     "horas",
+     "años"
+    ],
+    [
+     "S",
+     "temperaturas",
+     "temperacuras"
+    ],
+    [
+     "S",
+     "máximas",
+     "máxima"
+    ],
+    [
+     "S",
+     "veintidós",
+     "veinticuatro"
+    ],
+    [
+     "S",
+     "grados",
+     "años"
+    ],
+    [
+     "I",
+     null,
+     "balon"
+    ],
+    [
+     "S",
+     "baloncesto",
+     "seis"
+    ],
+    [
+     "I",
+     null,
+     "que"
+    ],
+    [
+     "S",
+     "tercer",
+     "ser"
+    ],
+    [
+     "S",
+     "consecutivo",
+     "con"
+    ],
+    [
+     "S",
+     "y",
+     "siete"
+    ],
+    [
+     "S",
+     "ya",
+     "cinco"
+    ],
+    [
+     "S",
+     "es",
+     "y"
+    ],
+    [
+     "S",
+     "segundo",
+     "a"
+    ],
+    [
+     "S",
+     "en",
+     "ese"
+    ],
+    [
+     "S",
+     "la",
+     "uno"
+    ],
+    [
+     "S",
+     "clasificación",
+     "siete"
+    ],
+    [
+     "S",
+     "y",
+     "interminamos"
+    ],
+    [
+     "S",
+     "terminamos",
+     "con"
+    ],
+    [
+     "S",
+     "con",
+     "tu"
+    ],
+    [
+     "S",
+     "cultura",
+     "tira"
+    ],
+    [
+     "S",
+     "el",
+     "en"
+    ],
+    [
+     "S",
+     "jueves",
+     "cueres"
+    ],
+    [
+     "D",
+     "pescadores",
+     null
+    ],
+    [
+     "S",
+     "del",
+     "que"
+    ],
+    [
+     "S",
+     "delta",
+     "esnavores"
+    ],
+    [
+     "S",
+     "ebro",
+     "centro"
+    ]
+   ]
+  },
+  {
+   "modelo": "small",
+   "snr_db": null,
+   "hipotesis": "Buenas noches. La tormenta de esta tarde ha dejado más de 40 litros por metro cuadrado en el litoral de Tarragona. Los servicios de emergencia han atendido 120 avisos, la mayoría por calles inundadas y árboles caídos. El tráfico ferroviario entre Barcelona y Valencia se ha interrumpido durante dos horas. Mañana el cielo estará despejado, con temperaturas máximas de 22 grados. En deportes, el equipo de Baloncesto de la ciudad ha ganado su tercer partido consecutivo y ya es segundo en la clasificación. Y terminamos con Cultura. El Festival de Cine Documental abre el jueves con una película sobre los pescadores del Delta del Ebro.",
+   "wer": 0.0,
+   "wer_sin_cifras": 0.03773584905660377,
+   "S": 0,
+   "D": 0,
+   "I": 0,
+   "N": 106,
+   "cer": 0.0,
+   "errores": []
+  },
+  {
+   "modelo": "small",
+   "snr_db": 20,
+   "hipotesis": "Buenas noches. La tormenta de esta tarde ha dejado más de 40 litros por metro cuadrado en el litoral de Tarragona. Los servicios de emergencia han atendido 120 avisos, la mayoría por calles inundadas y árboles caídos. El tráfico ferroviario entre Barcelona y Valencia se ha interrumpido durante dos horas. Mañana el cielo estará despejado, con temperaturas máximas de 22 grados. En deportes, el equipo de Baloncesto de la ciudad ha ganado su tercer partido consecutivo y ya es segundo en la clasificación. Y terminamos con Cultura. El Festival de Cine Documental abre el jueves con una película sobre los pescadores del Delta del Ebro.",
+   "wer": 0.0,
+   "wer_sin_cifras": 0.03773584905660377,
+   "S": 0,
+   "D": 0,
+   "I": 0,
+   "N": 106,
+   "cer": 0.0,
+   "errores": []
+  },
+  {
+   "modelo": "small",
+   "snr_db": 10,
+   "hipotesis": "Buenas noches. La tormenta de esta tarde ha dejado más de 40 litros por metro cuadrado en el litoral de Tarragona. Los servicios de emergencia han atendido 120 avisos, la mayoría por calles inundadas y árboles caídos. El tráfico ferroviario entre Barcelona y Valencia se ha interrumpido durante dos horas. Mañana el cielo estará despejado, con temperaturas máximas de 22 grados. En deportes, el equipo de Baloncesto de la ciudad ha ganado su tercer partido consecutivo y ya es segundo en la clasificación. Y terminamos con Cultura. El Festival de Cine Documental abre el jueves con una película sobre los pescadores del Delta de Legre.",
+   "wer": 0.018867924528301886,
+   "wer_sin_cifras": 0.05660377358490566,
+   "S": 2,
+   "D": 0,
+   "I": 0,
+   "N": 106,
+   "cer": 0.0036900369003690036,
+   "errores": [
+    [
+     "S",
+     "del",
+     "de"
+    ],
+    [
+     "S",
+     "ebro",
+     "legre"
+    ]
+   ]
+  },
+  {
+   "modelo": "small",
+   "snr_db": 5,
+   "hipotesis": "Buenas noches, la tormenta de esta tarde ha dejado más de 40 litros por metro cuadrado en el litoral de Tarragona. Los servicios de emergencia han atendido 120 avisos, la mayoría por calles inundadas y árboles caídos. El tráfico ferroviario entre Barcelona y Valencia se ha interrumpido durante dos horas. Mañana el cielo estará despejado, con temperaturas máximas de 22 grados. En deportes, el equipo de Baloncesto de la ciudad ha ganado su tercer partido consecutivo y ya es segundo en la clasificación. Y terminamos con Cultura. El Festival de Cine Documental abre el jueves con una película sobre los pescadores del Delta de Lengua.",
+   "wer": 0.018867924528301886,
+   "wer_sin_cifras": 0.05660377358490566,
+   "S": 2,
+   "D": 0,
+   "I": 0,
+   "N": 106,
+   "cer": 0.007380073800738007,
+   "errores": [
+    [
+     "S",
+     "del",
+     "de"
+    ],
+    [
+     "S",
+     "ebro",
+     "lengua"
+    ]
+   ]
+  },
+  {
+   "modelo": "small",
+   "snr_db": 0,
+   "hipotesis": "Buenas noches. La tormenta de esta tarde ha dejado más de 40 litros por metro cuadrado en el litoral de Tabacón. Los servicios de emergencia han atendido 120 avisos, la mayoría por calles inundadas y árboles caídos. El tráfico ferroviario entre Barcelona y Valencia se ha interrumpido durante dos horas. Mañana el cielo estará despejado, con temperaturas máximas de 22 grados. En deportes, el equipo de Baloncesto de la ciudad ha ganado su tercer partido consecutivo, y ya es segundo en la clasificación. Y terminamos con Cultura. El Festival de Cine Documental abre el jueves con una película sobre los pescadores del Delta de López.",
+   "wer": 0.02830188679245283,
+   "wer_sin_cifras": 0.0660377358490566,
+   "S": 3,
+   "D": 0,
+   "I": 0,
+   "N": 106,
+   "cer": 0.016605166051660517,
+   "errores": [
+    [
+     "S",
+     "tarragona",
+     "tabacón"
+    ],
+    [
+     "S",
+     "del",
+     "de"
+    ],
+    [
+     "S",
+     "ebro",
+     "lópez"
+    ]
+   ]
+  },
+  {
+   "modelo": "small",
+   "snr_db": -5,
+   "hipotesis": "Buenas noches, la tormenta de esta tarde ha dejado más de 40 litros con método cuadrado en el mineral de la ciudad. Los servicios de emergencia han atendido 120 avisos, la mayoría por calles inundadas y árboles calientes. Un tráfico perrodiario entre Barcelona y Valencia se ha intervintido durante dos días. Mañana el cielo estará despojado, con temperaturas máximas de 22 grados. En Deportes, el equipo de Baloncesto de la ciudad ha ganado su tercer partido consecutivo, y ya es segundo en la clasificación. Y terminamos con Cultura. El Festival de Cine Documental abre el jueves con una película sobre los pescadores del centro de López.",
+   "wer": 0.1320754716981132,
+   "wer_sin_cifras": 0.16981132075471697,
+   "S": 13,
+   "D": 0,
+   "I": 1,
+   "N": 106,
+   "cer": 0.07749077490774908,
+   "errores": [
+    [
+     "S",
+     "por",
+     "con"
+    ],
+    [
+     "S",
+     "metro",
+     "método"
+    ],
+    [
+     "S",
+     "litoral",
+     "mineral"
+    ],
+    [
+     "I",
+     null,
+     "la"
+    ],
+    [
+     "S",
+     "tarragona",
+     "ciudad"
+    ],
+    [
+     "S",
+     "caídos",
+     "calientes"
+    ],
+    [
+     "S",
+     "el",
+     "un"
+    ],
+    [
+     "S",
+     "ferroviario",
+     "perrodiario"
+    ],
+    [
+     "S",
+     "interrumpido",
+     "intervintido"
+    ],
+    [
+     "S",
+     "horas",
+     "días"
+    ],
+    [
+     "S",
+     "despejado",
+     "despojado"
+    ],
+    [
+     "S",
+     "delta",
+     "centro"
+    ],
+    [
+     "S",
+     "del",
+     "de"
+    ],
+    [
+     "S",
+     "ebro",
+     "lópez"
+    ]
+   ]
+  }
+ ]
+}

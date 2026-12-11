@@ -1,0 +1,19 @@
+{
+ "nombre": "Especificación de entrega del proyecto integrador (inventada, al estilo de las cadenas)",
+ "contenedor": "mov",
+ "codec_video": "prores",
+ "perfil_video": "HQ",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 25,
+ "pix_fmt": "yuv422p10le",
+ "negro_max_s": 0.5,
+ "fs": 48000,
+ "canales": 2,
+ "codec_audio": "pcm_s24le",
+ "sonoridad_lufs": -23.0,
+ "tolerancia_lu": 0.2,
+ "pico_dbtp": -1.0,
+ "coherencia_lu": 0.2,
+ "fuentes": "EBU R 128 V5 (2023): -23,0 LUFS ± 0,2 LU (control de calidad; ±1,0 LU solo en directo), ≤ -1 dBTP; AES5-2018: 48 kHz"
+}

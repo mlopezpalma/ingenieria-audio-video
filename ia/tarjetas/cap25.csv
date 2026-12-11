@@ -1,0 +1,13 @@
+anverso;reverso
+¿Qué es una escalera de calidades (ladder)?;El conjunto de versiones de la misma pieza a distintas resoluciones y tasas entre las que el reproductor elige segmento a segmento.
+Duración de segmento recomendada por Apple para HLS;6 s nominales, con un IDR cada 2 s (HLS Authoring Specification).
+Latencia de HLS o DASH clásicos;Codificador + red + duración del segmento × (segmentos en el búfer + 1).
+¿Qué cambia LL-HLS?;Publica partes de segmento (de fracciones de segundo) antes de cerrar el segmento, y el reproductor arranca con pocas partes.
+¿Qué es CMAF?;Un formato común de segmentos fMP4 (ISO/IEC 23000-19) que pueden usar a la vez HLS y DASH.
+Ecuación del búfer;dB/dt = C/R − 1 segundos de vídeo por segundo (C capacidad de la red, R tasa de la calidad).
+¿Por qué media armónica en un ABR por tasa?;Porque pesa más las descargas lentas, que son las que vacían el búfer.
+¿Qué hace un ABR por búfer (BBA)?;Elige la calidad según cuántos segundos hay en el búfer: la más baja por debajo de una reserva y sube linealmente en un colchón.
+BANDWIDTH de la lista maestra;La tasa de pico que el reproductor debe suponer; no la media medida.
+CENC cbcs;Modo de cifrado común (ISO/IEC 23001-7) que permite servir una sola copia cifrada a FairPlay, Widevine y PlayReady.
+Tráfico al origen con CDN;Salida total × (1 − fracción de aciertos de caché).
+Métricas de calidad de experiencia;Arranque, tiempo y número de paradas, tasa media y número de cambios de calidad.

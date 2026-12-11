@@ -1,0 +1,2 @@
+Control de calidad técnico: entrega-v2.mov
+Resultado: ACEPTADA (0 de 12 pruebas no cumplen)

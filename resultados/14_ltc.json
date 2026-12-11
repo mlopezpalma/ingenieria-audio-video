@@ -1,0 +1,289 @@
+{
+ "numpy": "2.2.6",
+ "fs": 48000,
+ "palabras": 100,
+ "t_subida_s": 4e-05,
+ "ruido": {
+  "20": {
+   "bien": 100,
+   "de": 100,
+   "falsas": 0,
+   "fraccion": 1.0
+  },
+  "10": {
+   "bien": 48,
+   "de": 100,
+   "falsas": 14,
+   "fraccion": 0.48
+  },
+  "6": {
+   "bien": 0,
+   "de": 100,
+   "falsas": 1,
+   "fraccion": 0.0
+  },
+  "3": {
+   "bien": 0,
+   "de": 100,
+   "falsas": 0,
+   "fraccion": 0.0
+  },
+  "0": {
+   "bien": 0,
+   "de": 100,
+   "falsas": 0,
+   "fraccion": 0.0
+  },
+  "-3": {
+   "bien": 0,
+   "de": 100,
+   "falsas": 0,
+   "fraccion": 0.0
+  },
+  "-6": {
+   "bien": 0,
+   "de": 100,
+   "falsas": 0,
+   "fraccion": 0.0
+  }
+ },
+ "suavizado_muestras": 6,
+ "ruido_filtrado": {
+  "20": {
+   "bien": 100,
+   "de": 100,
+   "falsas": 0,
+   "fraccion": 1.0
+  },
+  "10": {
+   "bien": 100,
+   "de": 100,
+   "falsas": 0,
+   "fraccion": 1.0
+  },
+  "6": {
+   "bien": 96,
+   "de": 100,
+   "falsas": 2,
+   "fraccion": 0.96
+  },
+  "3": {
+   "bien": 72,
+   "de": 100,
+   "falsas": 7,
+   "fraccion": 0.72
+  },
+  "0": {
+   "bien": 3,
+   "de": 100,
+   "falsas": 25,
+   "fraccion": 0.03
+  },
+  "-3": {
+   "bien": 0,
+   "de": 100,
+   "falsas": 1,
+   "fraccion": 0.0
+  },
+  "-6": {
+   "bien": 0,
+   "de": 100,
+   "falsas": 0,
+   "fraccion": 0.0
+  }
+ },
+ "velocidad": {
+  "0.5": {
+   "bien": 100,
+   "de": 100,
+   "falsas": 0,
+   "fraccion": 1.0
+  },
+  "0.9": {
+   "bien": 100,
+   "de": 100,
+   "falsas": 0,
+   "fraccion": 1.0
+  },
+  "1.0": {
+   "bien": 100,
+   "de": 100,
+   "falsas": 0,
+   "fraccion": 1.0
+  },
+  "1.1": {
+   "bien": 100,
+   "de": 100,
+   "falsas": 0,
+   "fraccion": 1.0
+  },
+  "2.0": {
+   "bien": 100,
+   "de": 100,
+   "falsas": 0,
+   "fraccion": 1.0
+  }
+ },
+ "suavizados": {
+  "3": {
+   "20": {
+    "bien": 100,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 1.0
+   },
+   "10": {
+    "bien": 100,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 1.0
+   },
+   "6": {
+    "bien": 78,
+    "de": 100,
+    "falsas": 7,
+    "fraccion": 0.78
+   },
+   "3": {
+    "bien": 0,
+    "de": 100,
+    "falsas": 29,
+    "fraccion": 0.0
+   },
+   "0": {
+    "bien": 0,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 0.0
+   },
+   "-3": {
+    "bien": 0,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 0.0
+   },
+   "-6": {
+    "bien": 0,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 0.0
+   }
+  },
+  "12": {
+   "20": {
+    "bien": 100,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 1.0
+   },
+   "10": {
+    "bien": 100,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 1.0
+   },
+   "6": {
+    "bien": 99,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 0.99
+   },
+   "3": {
+    "bien": 73,
+    "de": 100,
+    "falsas": 13,
+    "fraccion": 0.73
+   },
+   "0": {
+    "bien": 21,
+    "de": 100,
+    "falsas": 18,
+    "fraccion": 0.21
+   },
+   "-3": {
+    "bien": 0,
+    "de": 100,
+    "falsas": 3,
+    "fraccion": 0.0
+   },
+   "-6": {
+    "bien": 0,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 0.0
+   }
+  },
+  "24": {
+   "20": {
+    "bien": 0,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 0.0
+   },
+   "10": {
+    "bien": 0,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 0.0
+   },
+   "6": {
+    "bien": 0,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 0.0
+   },
+   "3": {
+    "bien": 0,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 0.0
+   },
+   "0": {
+    "bien": 0,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 0.0
+   },
+   "-3": {
+    "bien": 0,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 0.0
+   },
+   "-6": {
+    "bien": 0,
+    "de": 100,
+    "falsas": 0,
+    "fraccion": 0.0
+   }
+  }
+ },
+ "drop_frame": {
+  "leidas": [
+   "00:00:59;20",
+   "00:00:59;21",
+   "00:00:59;22",
+   "00:00:59;23",
+   "00:00:59;24",
+   "00:00:59;25",
+   "00:00:59;26",
+   "00:00:59;27",
+   "00:00:59;28",
+   "00:00:59;29",
+   "00:01:00;02",
+   "00:01:00;03",
+   "00:01:00;04",
+   "00:01:00;05",
+   "00:01:00;06",
+   "00:01:00;07",
+   "00:01:00;08",
+   "00:01:00;09",
+   "00:01:00;10",
+   "00:01:00;11"
+  ],
+  "bien": 20,
+  "de": 20,
+  "falsas": 0,
+  "fraccion": 1.0
+ }
+}

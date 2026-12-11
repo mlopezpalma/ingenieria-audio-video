@@ -1,0 +1,22 @@
+{
+ "sin_filtro": {
+  "error_muestras": 0,
+  "retardo_grupo_500hz_muestras": 0.0
+ },
+ "o4_3000": {
+  "error_muestras": 7,
+  "retardo_grupo_500hz_muestras": 6.65
+ },
+ "o8_3000": {
+  "error_muestras": 15,
+  "retardo_grupo_500hz_muestras": 13.02
+ },
+ "o4_1000": {
+  "error_muestras": 22,
+  "retardo_grupo_500hz_muestras": 22.75
+ },
+ "o8_1000": {
+  "error_muestras": 45,
+  "retardo_grupo_500hz_muestras": 43.31
+ }
+}

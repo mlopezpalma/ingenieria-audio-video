@@ -1,0 +1,15 @@
+anverso;reverso
+Estructura de una subtrama AES3;32 intervalos: preámbulo, hasta 24 bits de audio y los bits V (validez), U (usuario), C (estado del canal) y P (paridad).
+Tasa de AES3 a 48 kHz;3,072 Mb/s (2 · 32 · 48 000); 6,144 Mbaudios en la línea por la bifase.
+¿Qué es un bloque AES3?;192 tramas; los 192 bits de estado de cada canal forman 24 bytes. A 48 kHz dura 4 ms. Empieza con el preámbulo Z.
+Tres propiedades de la modulación bifase de marca;Sin componente continua, reloj recuperable (al menos una transición por bit) e insensible a la polaridad.
+MADI (AES10-2020);64 canales a 48 kHz (56 con varispeed), subtramas de 32 bits, 125 Mb/s en línea con 4B5B.
+Tasas de la familia SDI;HD 1,485; 3G 2,97; 6G 5,94; 12G 11,88 Gb/s (y las mismas divididas por 1,001).
+¿Por qué 1080p24, 1080i25 y 1080p30 usan la misma interfaz?;Porque 2750 · 24 = 2640 · 25 = 2200 · 30: el mismo reloj de 74,25 MHz y la misma tasa, 1,485 Gb/s.
+Audio embebido en HD-SDI (ST 299-1);4 grupos de 4 canales: hasta 16 canales, en el borrado horizontal.
+HDMI 2.2;HDMI Forum, 2025: hasta 96 Gb/s con cable Ultra96; protocolo de indicación de latencia (LIP).
+Palabra LTC;80 bits por cuadro: dirección en BCD, 8 grupos de bits de usuario, indicadores y palabra de sincronismo en los bits 64–79 (0011111111111101).
+Regla del cuadro perdido;Se omiten los números 00 y 01 al empezar cada minuto, salvo los minutos 00, 10, 20, 30, 40 y 50. Se escribe con punto y coma: 01:00:00;02.
+Muestras de 48 kHz por cuadro a 29,97;1601,6: secuencia de 5 cuadros y 8008 muestras.
+Genlock frente a código de tiempo;El genlock alinea la fase de las señales; el código de tiempo da una dirección a cada cuadro.
+¿Por qué el sincronismo tri-nivel es más preciso?;Su instante de referencia es el cruce por cero de un impulso simétrico, que no depende de la amplitud ni de la pendiente.

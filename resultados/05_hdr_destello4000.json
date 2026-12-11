@@ -1,0 +1,10 @@
+{
+ "numpy": "2.2.6",
+ "destello_cdm2": 4000.0,
+ "metadatos": {
+  "maxcll": 4000.0,
+  "maxfall": 1648.339838946019,
+  "maxfall_sin_destello": 153.4528076008884,
+  "fraccion_sobre_blanco_media": 0.4750969328703704
+ }
+}

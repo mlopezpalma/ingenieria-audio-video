@@ -1,0 +1,20 @@
+{
+ "ultrafast": {
+  "bit_rate": 3806290,
+  "bytes": 1428526,
+  "psnr_y": 42.425427,
+  "ssim_y": 0.964781
+ },
+ "medium": {
+  "bit_rate": 1448493,
+  "bytes": 544961,
+  "psnr_y": 38.328664,
+  "ssim_y": 0.953665
+ },
+ "veryslow": {
+  "bit_rate": 1190104,
+  "bytes": 447938,
+  "psnr_y": 38.084828,
+  "ssim_y": 0.953691
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "fs": 48000,
+ "segundos": 8.0,
+ "ffmpeg": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers",
+ "restauracion": {
+  "snr_sucia": 2.904747621013042,
+  "snr_zumbido": 11.235431391693055,
+  "snr_clics": 14.268214197908161,
+  "snr_final": 21.001084868924288,
+  "clics_reales": 40,
+  "clics_encontrados": 40,
+  "muestras_marcadas": 120
+ },
+ "mezcla": {
+  "stems": {
+   "dialogo": {
+    "integrada": -27.486304818403838,
+    "tp": -11.86632526377334
+   },
+   "musica": {
+    "integrada": -30.17848182230387,
+    "tp": -21.57481748426024
+   },
+   "efectos": {
+    "integrada": -27.840006086636638,
+    "tp": -0.9096224361824297
+   },
+   "mezcla": {
+    "integrada": -25.172982969132736,
+    "tp": -0.8770017066828496,
+    "lra": 1.0758383598367693
+   }
+  },
+  "normalizada": {
+   "ganancia_db": 2.172982969132736,
+   "limitado": true,
+   "integrada": -23.00000000000006,
+   "tp": -1.1807379561330846
+  },
+  "nulo_ganancia_db": -320.13345121543625,
+  "nulo_entrega_db": -27.247567045825775,
+  "me_integrada": -25.204874007418024,
+  "ffmpeg_ebur128": {
+   "integrada": -23.0,
+   "tp": -1.2,
+   "lra": 1.1
+  }
+ }
+}

@@ -1,0 +1,14 @@
+anverso;reverso
+¿Qué muestra un monitor de forma de onda?;El nivel (Y' o R'G'B') de cada píxel frente a su posición horizontal en la imagen.
+¿Qué muestra un vectorscopio?;Cr frente a Cb de cada píxel: el ángulo es el tono y la distancia al centro, la saturación.
+Niveles legales BT.709 de 10 bits;Y' de 64 (negro) a 940 (blanco); Cb y Cr de 64 a 960, con 512 en el centro.
+Corrección primaria;Actúa sobre toda la imagen: negro, medios tonos, blanco, balance y saturación.
+Corrección secundaria;Actúa sobre una zona aislada por color (llave HSL), por forma (ventana) o con seguimiento.
+ASC CDL;Pendiente, desplazamiento y potencia por canal, y una saturación con luma BT.709: diez números que viajan entre programas.
+Lift, gamma y gain;Controles del negro, de los medios tonos y del blanco.
+LUT 3D;Tabla de N×N×N colores de salida; los demás se interpolan (trilineal o tetraédrica).
+¿Cómo crece el error de una LUT 3D con los nodos?;Como el cuadrado de la separación entre nodos: duplicar los nodos lo divide por cuatro (si la función es suave).
+Orden de los datos en un .cube;El índice del rojo varía más deprisa, luego el verde y luego el azul.
+Blanco de referencia en HDR (BT.2408);203 cd/m²: 58 % de la señal PQ y 75 % de la HLG.
+ACES;Sistema de gestión de color de la Academia: transformaciones de entrada a un espacio lineal de escena, transformaciones de salida a cada pantalla.
+Referido a escena y referido a pantalla;Valores proporcionales a la luz de la escena frente a valores pensados para una pantalla concreta.

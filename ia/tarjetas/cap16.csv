@@ -1,0 +1,16 @@
+anverso;reverso
+ST 2022-6 frente a ST 2110;ST 2022-6 encapsula el SDI entero en RTP (1376 octetos por paquete); ST 2110 separa vídeo (sin borrado), audio y datos en flujos con el mismo reloj PTP.
+Partes de ST 2110 y su contenido;-10 reloj y sistema; -20 vídeo sin comprimir; -21 temporización; -22 vídeo comprimido CBR; -30 audio PCM; -31 AES3; -40 datos auxiliares; -41 metadatos rápidos; -43 subtítulos TTML.
+pgroup de 4:2:2 de 10 bits;5 octetos por 2 píxeles (Cb, Y0, Cr, Y1).
+Modo BPM de ST 2110-20;7 bloques de 180 octetos: 1260 octetos de vídeo por paquete.
+Tasa de un 1080p50 4:2:2 10 bits en ST 2110-20;Unos 2,22 Gb/s con cabeceras: 2,07 Gb/s de imagen activa más un 7 % de cabeceras. Un 25 % menos que el 3G-SDI.
+¿Qué limita ST 2110-21?;Cómo se reparten los paquetes en el tiempo: la ráfaga máxima (CMAX) y el búfer del receptor virtual (VRXFULL), según el tipo de emisor.
+Tipos de emisor de ST 2110-21;N: con huecos en el borrado vertical. NL: lineal. W: lineal y con mucha más irregularidad (software).
+Reloj RTP del vídeo ST 2110-20;90 kHz: 1800 por cuadro a 50 Hz; todos los paquetes de un cuadro llevan la misma marca.
+NMOS IS-04 e IS-05;IS-04 (v1.3.3): registro y descubrimiento. IS-05 (v1.2.0): gestión de conexiones, con el SDP. AMWA.
+ST 2110-22 y JPEG XS;Vídeo comprimido con tasa constante; JPEG XS (ISO/IEC 21122-1:2024, RFC 9134) es intracuadro y de latencia de fracción de cuadro.
+NDI;Sistema propietario de Vizrt (versión 6.4) con vídeo comprimido por redes corrientes y descubrimiento automático.
+¿Es SRT una norma?;No. Es un protocolo de Haivision con biblioteca libre (libsrt 1.5.7, MPL-2.0); su borrador del IETF caducó.
+Latencia de SRT;120 ms por defecto; la documentación recomienda 3 o 4 veces el RTT.
+Pérdida residual con k reintentos;P ≈ p · [1 − (1 − p)²]^k, con k = ⌊(L − RTT/2)/RTT⌋.
+RIST;Especificación de la VSF: TR-06-1 (simple), TR-06-2 (principal) y TR-06-3 (avanzado); libRIST 0.2.21.

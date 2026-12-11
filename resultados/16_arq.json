@@ -1,0 +1,256 @@
+{
+ "numpy": "2.2.6",
+ "rtt_s": 0.04,
+ "arq": {
+  "0.01_1": {
+   "p": 0.01,
+   "latencia_s": 0.04,
+   "rtt_s": 0.04,
+   "residual": 0.00991,
+   "reenvios_por_paquete": 0.0,
+   "retardo_medio_s": 0.019999999999999997,
+   "retardo_max_s": 0.02,
+   "aprox": 0.01
+  },
+  "0.01_2": {
+   "p": 0.01,
+   "latencia_s": 0.08,
+   "rtt_s": 0.04,
+   "residual": 0.00022,
+   "reenvios_por_paquete": 0.00972,
+   "retardo_medio_s": 0.02039589709736144,
+   "retardo_max_s": 0.06200000000000472,
+   "aprox": 0.00019900000000000028
+  },
+  "0.01_3": {
+   "p": 0.01,
+   "latencia_s": 0.12,
+   "rtt_s": 0.04,
+   "residual": 0.0,
+   "reenvios_por_paquete": 0.00995,
+   "retardo_medio_s": 0.020414040000000026,
+   "retardo_max_s": 0.1010000000000133,
+   "aprox": 3.9601000000000114e-06
+  },
+  "0.01_4": {
+   "p": 0.01,
+   "latencia_s": 0.16,
+   "rtt_s": 0.04,
+   "residual": 0.0,
+   "reenvios_por_paquete": 0.00995,
+   "retardo_medio_s": 0.020414040000000026,
+   "retardo_max_s": 0.1010000000000133,
+   "aprox": 7.880599000000035e-08
+  },
+  "0.01_6": {
+   "p": 0.01,
+   "latencia_s": 0.24,
+   "rtt_s": 0.04,
+   "residual": 0.0,
+   "reenvios_por_paquete": 0.00995,
+   "retardo_medio_s": 0.020414040000000026,
+   "retardo_max_s": 0.1010000000000133,
+   "aprox": 3.1207960099900224e-11
+  },
+  "0.02_1": {
+   "p": 0.02,
+   "latencia_s": 0.04,
+   "rtt_s": 0.04,
+   "residual": 0.01928,
+   "reenvios_por_paquete": 0.0,
+   "retardo_medio_s": 0.02,
+   "retardo_max_s": 0.02,
+   "aprox": 0.02
+  },
+  "0.02_2": {
+   "p": 0.02,
+   "latencia_s": 0.08,
+   "rtt_s": 0.04,
+   "residual": 0.00089,
+   "reenvios_por_paquete": 0.01866,
+   "retardo_medio_s": 0.02075099838856587,
+   "retardo_max_s": 0.06300000000000239,
+   "aprox": 0.0007920000000000016
+  },
+  "0.02_3": {
+   "p": 0.02,
+   "latencia_s": 0.12,
+   "rtt_s": 0.04,
+   "residual": 4e-05,
+   "reenvios_por_paquete": 0.01953,
+   "retardo_medio_s": 0.020818812752510144,
+   "retardo_max_s": 0.10200000000000387,
+   "aprox": 3.136320000000013e-05
+  },
+  "0.02_4": {
+   "p": 0.02,
+   "latencia_s": 0.16,
+   "rtt_s": 0.04,
+   "residual": 0.0,
+   "reenvios_por_paquete": 0.01957,
+   "retardo_medio_s": 0.020823620000000046,
+   "retardo_max_s": 0.14100000000001955,
+   "aprox": 1.2419827200000075e-06
+  },
+  "0.02_6": {
+   "p": 0.02,
+   "latencia_s": 0.24,
+   "rtt_s": 0.04,
+   "residual": 0.0,
+   "reenvios_por_paquete": 0.01957,
+   "retardo_medio_s": 0.020823620000000046,
+   "retardo_max_s": 0.14100000000001955,
+   "aprox": 1.9476276221952194e-09
+  },
+  "0.05_1": {
+   "p": 0.05,
+   "latencia_s": 0.04,
+   "rtt_s": 0.04,
+   "residual": 0.04908,
+   "reenvios_por_paquete": 0.0,
+   "retardo_medio_s": 0.019999999999999997,
+   "retardo_max_s": 0.02,
+   "aprox": 0.05
+  },
+  "0.05_2": {
+   "p": 0.05,
+   "latencia_s": 0.08,
+   "rtt_s": 0.04,
+   "residual": 0.0047,
+   "reenvios_por_paquete": 0.04661,
+   "retardo_medio_s": 0.021832020496332868,
+   "retardo_max_s": 0.06300000000000239,
+   "aprox": 0.004875000000000002
+  },
+  "0.05_3": {
+   "p": 0.05,
+   "latencia_s": 0.12,
+   "rtt_s": 0.04,
+   "residual": 0.00057,
+   "reenvios_por_paquete": 0.05096,
+   "retardo_medio_s": 0.022153637573416967,
+   "retardo_max_s": 0.10200000000000387,
+   "aprox": 0.0004753125000000003
+  },
+  "0.05_4": {
+   "p": 0.05,
+   "latencia_s": 0.16,
+   "rtt_s": 0.04,
+   "residual": 0.0001,
+   "reenvios_por_paquete": 0.05141,
+   "retardo_medio_s": 0.022206650665066628,
+   "retardo_max_s": 0.14200000000001012,
+   "aprox": 4.634296875000005e-05
+  },
+  "0.05_6": {
+   "p": 0.05,
+   "latencia_s": 0.24,
+   "rtt_s": 0.04,
+   "residual": 0.0,
+   "reenvios_por_paquete": 0.05152,
+   "retardo_medio_s": 0.022222940000000125,
+   "retardo_max_s": 0.1810000000000258,
+   "aprox": 4.4054784667968823e-07
+  },
+  "0.1_1": {
+   "p": 0.1,
+   "latencia_s": 0.04,
+   "rtt_s": 0.04,
+   "residual": 0.0983,
+   "reenvios_por_paquete": 0.0,
+   "retardo_medio_s": 0.02,
+   "retardo_max_s": 0.02,
+   "aprox": 0.1
+  },
+  "0.1_2": {
+   "p": 0.1,
+   "latencia_s": 0.08,
+   "rtt_s": 0.04,
+   "residual": 0.01888,
+   "reenvios_por_paquete": 0.08762,
+   "retardo_medio_s": 0.023308840916503763,
+   "retardo_max_s": 0.06499999999999773,
+   "aprox": 0.018999999999999996
+  },
+  "0.1_3": {
+   "p": 0.1,
+   "latencia_s": 0.12,
+   "rtt_s": 0.04,
+   "residual": 0.0037,
+   "reenvios_por_paquete": 0.10477,
+   "retardo_medio_s": 0.02449821338954154,
+   "retardo_max_s": 0.1039999999999992,
+   "aprox": 0.003609999999999998
+  },
+  "0.1_4": {
+   "p": 0.1,
+   "latencia_s": 0.16,
+   "rtt_s": 0.04,
+   "residual": 0.00062,
+   "reenvios_por_paquete": 0.10809,
+   "retardo_medio_s": 0.024853168964758404,
+   "retardo_max_s": 0.1430000000000149,
+   "aprox": 0.0006858999999999995
+  },
+  "0.1_6": {
+   "p": 0.1,
+   "latencia_s": 0.24,
+   "rtt_s": 0.04,
+   "residual": 4e-05,
+   "reenvios_por_paquete": 0.10883,
+   "retardo_medio_s": 0.024950228009120626,
+   "retardo_max_s": 0.2219999999999942,
+   "aprox": 2.4760989999999964e-05
+  },
+  "0.2_1": {
+   "p": 0.2,
+   "latencia_s": 0.04,
+   "rtt_s": 0.04,
+   "residual": 0.19868,
+   "reenvios_por_paquete": 0.0,
+   "retardo_medio_s": 0.019999999999999997,
+   "retardo_max_s": 0.02,
+   "aprox": 0.2
+  },
+  "0.2_2": {
+   "p": 0.2,
+   "latencia_s": 0.08,
+   "rtt_s": 0.04,
+   "residual": 0.07125,
+   "reenvios_por_paquete": 0.16119,
+   "retardo_medio_s": 0.025750158815612663,
+   "retardo_max_s": 0.06700000000000728,
+   "aprox": 0.07199999999999998
+  },
+  "0.2_3": {
+   "p": 0.2,
+   "latencia_s": 0.12,
+   "rtt_s": 0.04,
+   "residual": 0.02627,
+   "reenvios_por_paquete": 0.21838,
+   "retardo_medio_s": 0.02924148377887139,
+   "retardo_max_s": 0.10600000000000165,
+   "aprox": 0.025919999999999985
+  },
+  "0.2_4": {
+   "p": 0.2,
+   "latencia_s": 0.16,
+   "rtt_s": 0.04,
+   "residual": 0.00931,
+   "reenvios_por_paquete": 0.23907,
+   "retardo_medio_s": 0.03114855302869771,
+   "retardo_max_s": 0.14500000000001023,
+   "aprox": 0.009331199999999991
+  },
+  "0.2_6": {
+   "p": 0.2,
+   "latencia_s": 0.24,
+   "rtt_s": 0.04,
+   "residual": 0.00122,
+   "reenvios_por_paquete": 0.24943,
+   "retardo_medio_s": 0.03245565590019885,
+   "retardo_max_s": 0.22400000000003217,
+   "aprox": 0.001209323519999998
+  }
+ }
+}

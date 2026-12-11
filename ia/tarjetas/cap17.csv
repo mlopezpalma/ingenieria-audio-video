@@ -1,0 +1,13 @@
+anverso;reverso
+¿Qué dos cosas aprovecha la compresión de vídeo?;La redundancia (espacial y temporal), que se quita sin pérdida, y la irrelevancia perceptiva, que se quita con pérdida.
+¿Comprime la DCT por sí sola?;No: es ortonormal y reversible. Concentra la energía en pocos coeficientes; comprimen la cuantificación y la codificación de entropía.
+¿Cada cuántas unidades de QP se duplica el paso de cuantificación en H.264 y HEVC?;Cada 6 (unos 12 % por unidad); Qstep = 1 con QP 4.
+Cuadros I, P y B;I: sin referencias. P: predicción desde cuadros anteriores. B: predicción desde anteriores y posteriores (añade retardo de reordenación).
+¿Qué es un GOP?;El grupo de cuadros entre dos cuadros de acceso aleatorio (I o IDR); fija el retardo de cambio de canal y la facilidad de edición.
+PSNR;10·log₁₀(MAX²/ECM), en dB, frente a una referencia. Simple y aditiva, pero no perceptiva.
+SSIM;Índice de semejanza estructural (Wang et al., 2004): compara media, contraste y estructura local; 1 = idénticas.
+VMAF;Métrica de Netflix que fusiona varias medidas con un modelo entrenado con notas de espectadores; escala 0–100; modelo por defecto vmaf_v0.6.1.
+BD-rate;Diferencia media de tasa entre dos curvas tasa-calidad a igual calidad (Bjøntegaard, VCEG-M33, 2001).
+¿Por qué los códecs de producción son intracuadro?;Cada cuadro se decodifica solo (edición fluida y cortes en cualquier cuadro) y aguantan varias generaciones.
+JPEG XS;Códec ligero de latencia de unas pocas líneas para contribución y ST 2110-22; relaciones típicas de hasta 10:1 (ISO/IEC 21122).
+Contenedor frente a códec;El contenedor (MXF, MOV, MP4) organiza flujos y metadatos; el códec comprime. Cambiar de contenedor no recomprime.

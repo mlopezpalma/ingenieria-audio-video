@@ -1,0 +1,11 @@
+anverso;reverso
+¿Qué cinco eslabones tiene la cadena audiovisual?;Captura, producción, postproducción, continuidad y emisión, y distribución.
+¿Qué transporta SDI que no transporta ST 2110-20?;El borrado de la trama (con el audio embebido y los datos auxiliares): ST 2110-20 solo lleva la imagen activa; audio y datos van en flujos aparte.
+Tasa de 3G-SDI;2,97 Gb/s (y 2,97/1,001 Gb/s): trama 1080 de 2640 × 1125 a 50p, 10 bits, Y y C multiplexadas.
+Tasa de HD-SDI;1,485 Gb/s (y 1,485/1,001 Gb/s): 1080i, 1080p25 o 1080p30.
+Muestras por píxel en 4:2:2 y en 4:2:0;2 y 1,5.
+¿Cuántos bits ocupa un canal en una subtrama AES3 o MADI?;32, aunque la muestra tenga 24 bits.
+Tasa de AES3 a 48 kHz;3,072 Mb/s: 2 subtramas × 32 bits × 48 000 tramas/s.
+¿Por qué la tasa con CRF constante no es una propiedad del códec?;Porque depende del contenido: el ruido y el movimiento cuestan bits.
+¿Qué domina la latencia de HLS o DASH clásicos?;El búfer del reproductor: varios segmentos de varios segundos.
+Frecuencia de muestreo de producción recomendada por AES5;48 kHz.

@@ -1,0 +1,168 @@
+{
+ "numpy": "2.2.6",
+ "origen": "bt601",
+ "barras": {
+  "blanco": {
+   "codigos_origen": [
+    721,
+    512,
+    512
+   ],
+   "codigos_709_bien": [
+    721,
+    512,
+    512
+   ],
+   "angulo_bien": null,
+   "modulo_bien": 1.4099860612460714e-16,
+   "angulo_mal": null,
+   "modulo_mal": 0.0,
+   "de_mal": 2.6362595803518882e-14
+  },
+  "amarillo": {
+   "codigos_origen": [
+    646,
+    176,
+    567
+   ],
+   "codigos_709_bien": [
+    675,
+    189,
+    542
+   ],
+   "angulo_bien": 174.69276468118184,
+   "modulo_bien": 0.361570418595048,
+   "angulo_mal": 170.7036718601834,
+   "modulo_mal": 0.37999077184434654,
+   "de_mal": 6.894317970137494
+  },
+  "cian": {
+   "codigos_origen": [
+    525,
+    625,
+    176
+   ],
+   "codigos_709_bien": [
+    561,
+    600,
+    127
+   ],
+   "angulo_bien": 282.8496648682897,
+   "modulo_bien": 0.4408258550632923,
+   "angulo_mal": 288.58828238955135,
+   "modulo_mal": 0.3956390570615805,
+   "de_mal": 13.816864278159322
+  },
+  "verde": {
+   "codigos_origen": [
+    450,
+    289,
+    231
+   ],
+   "codigos_709_bien": [
+    516,
+    277,
+    157
+   ],
+   "angulo_bien": 236.53714106374235,
+   "modulo_bien": 0.4750895167493725,
+   "angulo_mal": 231.5646842913341,
+   "modulo_mal": 0.4003726391244022,
+   "de_mal": 12.039973430614785
+  },
+  "magenta": {
+   "codigos_origen": [
+    335,
+    735,
+    793
+   ],
+   "codigos_709_bien": [
+    254,
+    768,
+    824
+   ],
+   "angulo_bien": 50.714189632761446,
+   "modulo_bien": 0.4505834287769112,
+   "angulo_mal": 51.56468429133411,
+   "modulo_mal": 0.4003726391244022,
+   "de_mal": 6.7959438501975065
+  },
+  "rojo": {
+   "codigos_origen": [
+    260,
+    399,
+    848
+   ],
+   "codigos_709_bien": [
+    206,
+    434,
+    855
+   ],
+   "angulo_bien": 102.84281506878867,
+   "modulo_bien": 0.3931800694973628,
+   "angulo_mal": 108.58828238955137,
+   "modulo_mal": 0.3956390570615805,
+   "de_mal": 6.96506685409689
+  },
+  "azul": {
+   "codigos_origen": [
+    139,
+    848,
+    457
+   ],
+   "codigos_709_bien": [
+    111,
+    846,
+    481
+   ],
+   "angulo_bien": 354.6950824637864,
+   "modulo_bien": 0.37430155249088054,
+   "angulo_mal": 350.70367186018336,
+   "modulo_mal": 0.37999077184434654,
+   "de_mal": 5.3749202025015945
+  }
+ },
+ "ffmpeg": {
+  "ffmpeg": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers",
+  "max_dif_bt601": 1.0,
+  "max_dif_bt709": 1.0,
+  "max_dif_conversion": 1.0,
+  "codigos_conversion": [
+   [
+    720.0,
+    512.0,
+    512.0
+   ],
+   [
+    674.0,
+    189.0,
+    541.0
+   ],
+   [
+    561.0,
+    600.0,
+    127.0
+   ],
+   [
+    515.0,
+    278.0,
+    157.0
+   ],
+   [
+    254.0,
+    767.0,
+    824.0
+   ],
+   [
+    206.0,
+    434.0,
+    855.0
+   ],
+   [
+    111.0,
+    846.0,
+    482.0
+   ]
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+anverso;reverso
+Fórmula de Sabine;T = 0,161 V / A, con A = Σ Sᵢ αᵢ en m². Supone campo difuso y absorción media pequeña.
+¿Cuándo usar Eyring en lugar de Sabine?;Cuando la absorción media es alta (ᾱ de 0,3 o más): T = 0,161 V / (−S ln(1 − ᾱ)).
+Definición de T60;Tiempo que tarda la energía del campo reverberante en caer 60 dB tras apagar la fuente.
+Frecuencia de Schroeder;fₛ ≈ 2000 √(T/V): por debajo mandan los modos y por encima, el campo difuso.
+Modos axiales de una dimensión l;f = n c / (2l). Son los más fuertes, y coinciden si dos dimensiones son múltiplos sencillos.
+Distancia crítica;rc ≈ 0,057 √(Q V / T): donde el directo iguala al reverberante. Crece con √Q.
+¿A partir de qué frecuencia absorbe un poroso de espesor d pegado a la pared?;Hacia f ≈ c / (4d): 50 mm, unos 1,7 kHz.
+Frecuencia de un absorbente de membrana;f₀ ≈ 60 / √(m d), con m en kg/m² y d en m.
+Ley de masa;R₀ = 20 log₁₀(π f m / (ρc)): 6 dB más por cada duplicación de masa o de frecuencia.
+Tiempo de reverberación medio de BS.1116-3;Tm = 0,25 ∛(V / 100 m³) s entre 200 Hz y 4 kHz, con ±0,05 s.
+Reflexiones tempranas en BS.1116-3;Las de los primeros 15 ms, al menos 10 dB por debajo del directo entre 1 y 8 kHz.
+T20, T30 y EDT;Pendiente de −5 a −25 dB, de −5 a −35 dB y de 0 a −10 dB de la curva de caída, extrapolada a 60 dB.

@@ -1,0 +1,58 @@
+<!doctype html>
+<!-- Laboratorio 25: reproductor HLS mínimo con hls.js 1.7.5.
+     Sirve esta carpeta y ~/.cache/libro022/lab25 con
+     python laboratorios/25_servir.py  y abre http://localhost:8025 -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Laboratorio 25: HLS</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js"></script>
+<style>
+ body { font-family: sans-serif; max-width: 960px; margin: 1em auto; }
+ video { width: 100%; background: #000; }
+ pre { background: #eee; padding: .5em; height: 12em; overflow: auto; }
+</style>
+</head>
+<body>
+<h1>Laboratorio 25: escalera HLS</h1>
+<video id="v" controls muted></video>
+<p>Calidad forzada:
+ <select id="q"><option value="-1">automática (ABR)</option></select></p>
+<pre id="log"></pre>
+<script>
+const v = document.getElementById('v');
+const log = (t) => {
+  const p = document.getElementById('log');
+  p.textContent += (performance.now() / 1000).toFixed(2) + ' s  ' + t + '\n';
+  p.scrollTop = p.scrollHeight;
+};
+const fuente = 'media/maestra.m3u8';
+if (Hls.isSupported()) {
+  const hls = new Hls({ debug: false });
+  hls.loadSource(fuente);
+  hls.attachMedia(v);
+  hls.on(Hls.Events.MANIFEST_PARSED, (_, d) => {
+    const q = document.getElementById('q');
+    d.levels.forEach((l, i) => {
+      const o = document.createElement('option');
+      o.value = i; o.textContent = l.height + 'p, ' +
+        Math.round(l.bitrate / 1000) + ' kb/s';
+      q.appendChild(o);
+    });
+    q.onchange = () => { hls.currentLevel = +q.value; };
+    log('lista maestra: ' + d.levels.length + ' calidades');
+  });
+  hls.on(Hls.Events.LEVEL_SWITCHED, (_, d) =>
+    log('cambia a la calidad ' + d.level));
+  hls.on(Hls.Events.FRAG_LOADED, (_, d) => {
+    const s = d.frag.stats;
+    const dt = (s.loading.end - s.loading.start) / 1000;
+    log('segmento ' + d.frag.sn + ' (calidad ' + d.frag.level + '): ' +
+        (8 * s.total / dt / 1e6).toFixed(2) + ' Mb/s medidos');
+  });
+} else if (v.canPlayType('application/vnd.apple.mpegurl')) {
+  v.src = fuente;   // Safari reproduce HLS sin hls.js
+}
+</script>
+</body>
+</html>

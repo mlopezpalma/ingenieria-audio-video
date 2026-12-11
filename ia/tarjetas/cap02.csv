@@ -1,0 +1,13 @@
+anverso;reverso
+Presión de referencia del nivel de presión sonora;20 µPa: Lp = 20·log10(p/20 µPa) dB SPL.
+¿Cuántos dB SPL son 1 Pa?;94 dB SPL, el nivel de los calibradores de micrófono.
+Dos fuentes iguales e incoherentes: ¿cuánto sube el nivel?;3 dB (se suman potencias). Coherentes y en fase: 6 dB.
+Caída del nivel al doblar la distancia en campo libre;6 dB (la presión va con 1/r).
+Velocidad del sonido en el aire a 20 °C;Unos 343 m/s: c = 331,3·√(1 + T/273,15).
+¿Qué es una banda crítica?;El ancho del filtro auditivo en un punto de la membrana basilar: unos 160 Hz a 1 kHz (Zwicker) o un ERB de unos 133 Hz (Glasberg y Moore).
+¿Hacia dónde enmascara más un tono?;Hacia las frecuencias altas: la dispersión cae unos 25 dB/Bark hacia abajo y unos 10 dB/Bark hacia arriba.
+¿Cuántos sonios son 60 fonios?;4 sonios: la sonoridad se duplica cada 10 fonios por encima de 40.
+Fórmula de la ITD de una cabeza esférica;ITD = (a/c)·(θ + sen θ), máxima de unos 0,65 ms con a = 8,75 cm.
+¿Qué es el cono de confusión?;El conjunto de direcciones con la misma ITD e ILD. Lo resuelven el pabellón y el movimiento de la cabeza.
+¿A qué probabilidad de acierto converge una escalera 2-abajo 1-arriba?;Al 70,7 % (√0,5), según Levitt (1971).
+¿Qué es el efecto de precedencia?;El oído localiza en la dirección del primer frente de onda y suprime las de los ecos que llegan pocos milisegundos después.

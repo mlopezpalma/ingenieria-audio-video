@@ -1,0 +1,163 @@
+{
+ "numpy": "2.2.6",
+ "subtitulos": 12,
+ "fallos": [
+  {
+   "n": 1,
+   "regla": "velocidad",
+   "valor": 19.545
+  },
+  {
+   "n": 2,
+   "regla": "velocidad",
+   "valor": 24.265
+  },
+  {
+   "n": 2,
+   "regla": "longitud",
+   "valor": 38
+  },
+  {
+   "n": 3,
+   "regla": "corto",
+   "valor": 0.98
+  },
+  {
+   "n": 3,
+   "regla": "hueco",
+   "valor": 0.02
+  },
+  {
+   "n": 4,
+   "regla": "velocidad",
+   "valor": 20.0
+  },
+  {
+   "n": 5,
+   "regla": "velocidad",
+   "valor": 44.0
+  },
+  {
+   "n": 6,
+   "regla": "velocidad",
+   "valor": 15.667
+  },
+  {
+   "n": 7,
+   "regla": "velocidad",
+   "valor": 18.182
+  },
+  {
+   "n": 8,
+   "regla": "corto",
+   "valor": 0.55
+  },
+  {
+   "n": 8,
+   "regla": "hueco",
+   "valor": 0.05
+  },
+  {
+   "n": 9,
+   "regla": "velocidad",
+   "valor": 22.667
+  },
+  {
+   "n": 9,
+   "regla": "lineas",
+   "valor": 3
+  },
+  {
+   "n": 10,
+   "regla": "largo",
+   "valor": 7.8
+  },
+  {
+   "n": 11,
+   "regla": "velocidad",
+   "valor": 16.0
+  },
+  {
+   "n": 12,
+   "regla": "velocidad",
+   "valor": 32.632
+  },
+  {
+   "n": 12,
+   "regla": "longitud",
+   "valor": 62
+  }
+ ],
+ "fallos_por_regla": {
+  "velocidad": 9,
+  "longitud": 2,
+  "corto": 2,
+  "hueco": 2,
+  "lineas": 1,
+  "largo": 1
+ },
+ "subtitulos_con_fallos": 12,
+ "cps": [
+  19.55,
+  24.26,
+  9.18,
+  20.0,
+  44.0,
+  15.67,
+  18.18,
+  14.55,
+  22.67,
+  1.79,
+  16.0,
+  32.63
+ ],
+ "cps_medio": 19.87,
+ "imsc_parrafos": 12,
+ "vtt_bytes": 960,
+ "contraste": {
+  "blanco_sobre_gris_medio": 3.95,
+  "amarillo_sobre_blanco": 1.07,
+  "blanco_sobre_negro": 21.0,
+  "gris_claro_sobre_azul": 5.07
+ },
+ "opacidad_caja": 0.54,
+ "palabras_s": 2.5,
+ "pausas_colocadas": [
+  [
+   6.0,
+   9.5
+  ],
+  [
+   14.0,
+   15.2
+  ],
+  [
+   21.0,
+   26.0
+  ],
+  [
+   31.0,
+   33.5
+  ]
+ ],
+ "huecos": [
+  {
+   "inicio": 6.0,
+   "fin": 9.5,
+   "duracion": 3.5,
+   "palabras": 6
+  },
+  {
+   "inicio": 21.0,
+   "fin": 26.0,
+   "duracion": 5.0,
+   "palabras": 10
+  },
+  {
+   "inicio": 31.0,
+   "fin": 33.5,
+   "duracion": 2.5,
+   "palabras": 3
+  }
+ ]
+}

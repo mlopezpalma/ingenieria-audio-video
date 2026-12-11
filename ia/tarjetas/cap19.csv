@@ -1,0 +1,14 @@
+anverso;reverso
+¿Qué son los stems DME?;Las submezclas de diálogo, música y efectos; sumadas dan la mezcla completa.
+Versión M&E;Música y efectos sin diálogo, para doblar el programa a otros idiomas.
+Objetivo de sonoridad de EBU R 128;−23,0 LUFS integrados, con pico verdadero ≤ −1 dBTP.
+¿Qué mide BS.1770?;La sonoridad con ponderación K, bloques de 400 ms y puertas absoluta (−70 LUFS) y relativa (−10 LU); y el pico verdadero.
+dBFS, dBTP y LUFS;Nivel respecto al fondo de escala; pico verdadero tras sobremuestrear; sonoridad ponderada con puertas.
+Suma de dos señales incoherentes iguales;+3 dB (suman potencias). Coherentes y en fase: +6 dB (suman amplitudes).
+Fundido de potencia constante;Ganancias coseno y seno (−3 dB a la mitad): para señales incoherentes.
+Fundido de amplitud constante;Ganancias lineales (−6 dB a la mitad): para señales coherentes, dentro de la misma toma.
+Room tone;Ambiente de la sala sin diálogo; rellena cortes y sirve de referencia de ruido.
+¿Cómo se quita un zumbido de red?;Muescas estrechas en 50 Hz (o 60 Hz) y sus armónicos; cuanto más estrechas, más tardan en asentarse.
+Sustracción espectral;Resta el espectro medio del ruido a cada trama; necesita un suelo para no dejar ruido musical.
+Prueba de nulo de los stems;Mezcla − Σ stems: debe dar silencio. Un limitador en la mezcla la rompe.
+Mezcla descendente 5.1 → 2.0 (BS.775);Lo = L + 0,708·C + 0,708·Ls (y Ro igual); el LFE no se suma.

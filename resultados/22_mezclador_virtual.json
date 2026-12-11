@@ -1,0 +1,57 @@
+{
+ "numpy": "2.2.6",
+ "imagen": [
+  480,
+  270
+ ],
+ "claves": {
+  "pixeles_borde": 1640,
+  "pixeles_interior": 17184,
+  "premult_como_recto": {
+   "borde": {
+    "medio": -181.7,
+    "max_abs": 193.88
+   },
+   "interior": {
+    "medio": -64.56,
+    "max_abs": 72.7
+   }
+  },
+  "recto_como_premult": {
+   "borde": {
+    "medio": 207.62,
+    "max_abs": 473.86
+   },
+   "interior": {
+    "medio": 68.82,
+    "max_abs": 78.81
+   }
+  }
+ },
+ "croma": {
+  "verde_cb": -0.162,
+  "verde_cr": -0.2544,
+  "distancia_figura": 0.2389,
+  "estrecha": {
+   "r_dentro": 0.05,
+   "r_fuera": 0.1,
+   "err_borde": 0.251,
+   "err_interior": 0.0,
+   "err_fondo": 0.0
+  },
+  "ancha": {
+   "r_dentro": 0.05,
+   "r_fuera": 0.4,
+   "err_borde": 0.2869,
+   "err_interior": 0.4602,
+   "err_fondo": 0.0
+  },
+  "a_medida": {
+   "r_dentro": 0.03,
+   "r_fuera": 0.239,
+   "err_borde": 0.0687,
+   "err_interior": 0.014,
+   "err_fondo": 0.0
+  }
+ }
+}

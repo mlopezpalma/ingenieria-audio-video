@@ -1,0 +1,14 @@
+anverso;reverso
+¿Por qué la televisión terrestre usa OFDM?;Para que cada símbolo dure mucho más que los ecos: miles de portadoras lentas en lugar de una rápida, y una guarda que absorbe los ecos.
+Separación entre portadoras de OFDM;Δf = 1/Tu: 1116 Hz en el modo 8k de DVB-T (Tu = 896 µs).
+Condición de una red de frecuencia única;La diferencia de tiempos de llegada de dos emisores no supera la guarda: d ≤ c·Δ (67,2 km con Δ = 224 µs).
+Tasa útil de DVB-T;N·b·CR·(188/204)/(Tu·(1 + Δ/Tu)), con N = 6048 en 8k: 19,91 Mb/s con 64-QAM 2/3 y guarda 1/4.
+¿Qué códigos usa DVB-T2?;LDPC con un BCH externo, como DVB-S2; DVB-T usa convolucional y Reed-Solomon.
+Tasa de DVB-T2 de referencia en 8 MHz;40,21 Mb/s con 32k, guarda 1/128, PP7 y 256-QAM 2/3 (EBU Tech 3348), con unos 19,7 dB de C/N.
+Fin de la SD en la TDT española;14 de febrero de 2024 (Real Decreto 16/2023).
+UHD en DVB-T2 en España;Múltiple RGE2, desde el 5 de noviembre de 2026 (BOE-A-2026-16750).
+Eficiencia de DVB-S2;(Kbch − 80)/(64 800/b + 90) bits por símbolo sin pilotos: 1,981 con 8PSK 2/3.
+Balance de un enlace por satélite;C/N = PIRE − L + G/T + 228,6 − 10·log10 B (dB, con B en Hz).
+Regla de Carson;B ≈ 2·(Δf + fm): 180 kHz para FM monofónica con ±75 kHz y 15 kHz.
+Capacidad de un múltiple DAB;864 CU de 64 bits cada 24 ms: 2,304 Mb/s antes del código; 1,152 Mb/s de servicio con EEP 3-A.
+¿Qué es la MER?;Potencia de los puntos ideales frente a la del vector de error, en dB. Con solo ruido, coincide con la C/N.

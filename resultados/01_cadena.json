@@ -1,0 +1,61 @@
+{
+ "segundos": 4.0,
+ "ffmpeg": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers",
+ "fuente": "testsrc2=size=1920x1080:rate=50,noise=alls=6:allf=t,format=yuv422p10le",
+ "crf": 23,
+ "tono": "sine=frequency=1000:sample_rate=48000, -20 dBFS",
+ "master": {
+  "bytes": 1107074893,
+  "duracion_s": 4.0,
+  "video": {
+   "codec": "v210",
+   "bit_rate": 2211840000,
+   "pix_fmt": "yuv422p10le"
+  },
+  "audio": {
+   "codec": "pcm_s24le",
+   "bit_rate": 2304000,
+   "pix_fmt": null
+  }
+ },
+ "prores_hq": {
+  "bytes": 194920953,
+  "duracion_s": 4.0,
+  "video": {
+   "codec": "prores",
+   "bit_rate": 387530600,
+   "pix_fmt": "yuv422p10le"
+  },
+  "audio": {
+   "codec": "pcm_s24le",
+   "bit_rate": 2304000,
+   "pix_fmt": null
+  }
+ },
+ "h264": {
+  "bytes": 4171791,
+  "duracion_s": 4.0,
+  "video": {
+   "codec": "h264",
+   "bit_rate": 8313320,
+   "pix_fmt": "yuv420p"
+  },
+  "audio": {
+   "codec": "aac",
+   "bit_rate": 17482,
+   "pix_fmt": null
+  }
+ },
+ "psnr_prores": {
+  "y": 44.247089,
+  "u": 46.77218,
+  "v": 46.486772,
+  "media": 45.27607
+ },
+ "psnr_h264": {
+  "y": 36.958082,
+  "u": 38.272903,
+  "v": 38.08805,
+  "media": 37.52599
+ }
+}

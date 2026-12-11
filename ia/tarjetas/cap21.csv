@@ -1,0 +1,13 @@
+anverso;reverso
+Zonas seguras de EBU R 95;Acción: 3,5 % de margen en cada borde. Gráficos: 5 %. En 1920 × 1080, la de gráficos empieza en (96, 54).
+Luminancia relativa (WCAG 2.2);L = 0,2126 R + 0,7152 G + 0,0722 B con R, G y B linealizados desde sRGB.
+Razón de contraste (WCAG 2.2);(L1 + 0,05)/(L2 + 0,05), con L1 el color más claro; de 1:1 a 21:1.
+Contraste mínimo de WCAG 2.2 (AA);4,5:1 para texto normal y 3:1 para texto grande.
+Velocidad de lectura de referencia (UNE 153010);15 caracteres por segundo, 37 caracteres por línea y 2 líneas, según fuentes secundarias.
+Duración mínima de un subtítulo;Caracteres / velocidad: 66 caracteres a 15 caracteres/s necesitan 4,4 s.
+¿Qué formato de subtítulos usa la TDT?;Subtítulos DVB (EN 300 743), que viajan como imágenes en el flujo de transporte.
+IMSC 1.2;Perfiles de TTML del W3C (recomendación de 2020) para distribuir subtítulos de texto o de imagen; el formato de DASH y CMAF.
+¿Es WebVTT una recomendación del W3C?;No: es un borrador de candidata a recomendación.
+¿Dónde va la audiodescripción?;En los huecos del diálogo, con margen, sin pisar voces ni sonidos importantes (UNE 153020).
+Obligaciones del servicio público en abierto (Ley 13/2022);≥ 90 % de subtitulado, 15 h/semana de lengua de signos y 15 h de audiodescripción (art. 102.2).
+Obligaciones de las privadas en abierto (Ley 13/2022);≥ 80 % de subtitulado, 5 h/semana de lengua de signos y 5 h de audiodescripción (art. 102.1).

@@ -1,0 +1,13 @@
+anverso;reverso
+¿Qué es el pico verdadero?;El máximo de la señal reconstruida, medido con sobremuestreo ×4. Se da en dBTP y puede pasar del pico de las muestras.
+Objetivo de sonoridad de EBU R 128;−23,0 LUFS de sonoridad integrada, con pico verdadero ≤ −1 dBTP.
+Tolerancias de EBU R 128 (2023);±1,0 LU cuando no se puede alcanzar el objetivo (directo) y ±0,2 LU de error de medida en control de calidad.
+Máximo a corto plazo de R 128 s1;−18,0 LUFS (+5 LU) para anuncios y contenidos cortos.
+Las dos puertas de BS.1770;Absoluta a −70 LKFS y relativa a −10 LU por debajo de la sonoridad provisional.
+Bloques de la sonoridad integrada;400 ms con un 75 % de solape.
+Ventanas momentánea y a corto plazo;0,4 s y 3 s, sin puertas (EBU Tech 3341).
+Definición del LRA;Percentil 95 menos percentil 10 de la sonoridad a corto plazo, con puertas de −70 LUFS y −20 LU (EBU Tech 3342).
+Peso de los canales envolventes en BS.1770;1,41 (+1,5 dB). El LFE no se mide.
+Sonoridad de un tono estéreo de 1 kHz a −23 dBFS;−23 LUFS: la constante −0,691 anula la ganancia del filtro K a 997 Hz.
+Sonoridad en la TDT española;−23,0 LUFS ± 1,0 LU (Real Decreto 250/2025, arts. 10 y 11).
+¿Qué dice el art. 121.4 de la Ley 13/2022?;Que el nivel sonoro de la publicidad no puede superar el nivel medio del programa anterior. La CNMC lo mide con R 128.

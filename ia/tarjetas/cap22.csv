@@ -1,0 +1,13 @@
+anverso;reverso
+Programa y previo;El programa es la señal que sale al aire; el previo, la fuente preparada para entrar con la siguiente transición.
+¿Qué es una clave de salida (DSK)?;Una clave después de todas las transiciones, para capas que no cambian con las cámaras: logotipo, marcador.
+Clave lineal con relleno recto;S = F·α + B·(1 − α).
+Clave lineal con relleno premultiplicado;S = Fp + B·(1 − α), con Fp = F·α ya calculado por el generador.
+Premultiplicado tratado como recto;Transparencia efectiva α²: halo oscuro en los bordes y cajas semitransparentes más oscuras.
+Recto tratado como premultiplicado;Se suma el relleno completo donde α es pequeño: halo claro o marco saturado.
+Clave de croma ideal;Una rampa en el plano Cb-Cr desde el color del fondo hasta el del primer plano: los bordes son mezclas lineales de los dos.
+¿Cuánto retrasa un sincronizador de cuadro?;Hasta un cuadro (20 ms a 50 Hz); el audio de esa fuente debe retrasarse lo mismo.
+Cámara lenta a 150 cuadros/s emitida a 50;3 veces más lenta; exposición máxima de un tercio; log2(3) ≈ 1,58 pasos de luz menos.
+Retardo de la luz en la fibra monomodo;Unos 4,9 µs/km (índice de grupo de 1,4682 a 1550 nm).
+¿Qué es la producción remota (REMI)?;Cámaras y micrófonos en el recinto; realización, repetición, gráficos y sonido en un control fijo, unidos por una red de alta capacidad.
+¿Por qué la producción remota no usa PTP por la red extensa?;Porque sus mensajes sufren retardos variables; cada sede tiene su referencia enganchada a GPS.

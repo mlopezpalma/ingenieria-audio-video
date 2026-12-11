@@ -1,0 +1,13 @@
+anverso;reverso
+¿Por qué basta con tres números para el color?;Porque el ojo tiene tres tipos de conos: dos espectros con las mismas tres respuestas se ven iguales (metamerismo).
+¿Qué es la cromaticidad xy?;x = X/(X+Y+Z), y = Y/(X+Y+Z): el color sin la intensidad.
+¿Qué es la gama de una pantalla?;El triángulo de las cromaticidades de sus tres primarios en el diagrama.
+Blanco de BT.601, BT.709 y BT.2020;D65, x = 0,3127 e y = 0,3290.
+Coeficientes de luma de BT.709;KR = 0,2126, KG = 0,7152 y KB = 0,0722, deducidos de sus primarios.
+Coeficientes de luma de BT.601;KR = 0,299, KG = 0,587 y KB = 0,114, heredados de la televisión analógica.
+Rango estrecho de 10 bits;Y' de 64 a 940, y Cb y Cr de 64 a 960, con el cero en 512.
+¿Luma o luminancia?;Luminancia Y: lineal, de R, G y B lineales. Luma Y': suma ponderada de R', G' y B' no lineales.
+¿Qué hace la OETF de BT.709?;Comprime la luz de la escena: L elevado a 0,45, con un tramo lineal cerca del negro.
+¿Qué fija BT.1886?;La EOTF de los monitores de referencia de alta definición: potencia de exponente 2,4.
+¿Qué muestra un vectorscopio?;Cada píxel en el plano Cb, Cr: el ángulo es el tono y la distancia al centro, la saturación.
+¿Cuántos cuadros tiene 1080i50?;25 cuadros por segundo, en 50 campos de 540 líneas.

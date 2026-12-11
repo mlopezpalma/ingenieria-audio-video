@@ -1,0 +1,13 @@
+anverso;reverso
+Relación señal a ruido de un píxel;SNR = S/√(S + σr²): S en electrones, σr ruido de lectura. En las luces, √S; en las sombras, S/σr.
+¿De quién es el ruido de disparo?;De la luz: los fotones llegan al azar (Poisson) y la varianza es igual a la media. Ninguna electrónica lo elimina.
+Rango dinámico de un sensor;log2(pozo lleno / ruido de lectura) pasos; 20·log10 del mismo cociente en dB.
+Curva de transferencia de fotones;var(DN) = media(DN)/g + (σr/g)²: la pendiente da la ganancia de conversión g (e⁻/DN).
+¿Por qué se usan dos imágenes en la curva de transferencia de fotones?;Porque la varianza de su diferencia, dividida por 2, cancela el ruido fijo de patrón (PRNU).
+Tiempo de exposición con ángulo de obturador;t = (ángulo/360°)/cadencia: 180° a 25 cuadros/s son 1/50 s.
+Sesgo del obturador de cortinilla;Δx = v·T: velocidad en píxeles por segundo por el tiempo de lectura del cuadro.
+Ángulo de visión;α = 2·atan(w/2f), con w el ancho del sensor: la focal sola no dice nada.
+¿Qué mide el sensor de 2/3 de pulgada?;11 mm de diagonal (montura B4); en 16:9, 9,59 × 5,39 mm. El nombre viene de los tubos de cámara.
+Número f y luz;N = f/D y la luz va como 1/N²; cada factor √2 de N es un paso.
+Curva BT.709;V = 1,099·L elevado a 0,45 − 0,099 (L ≥ 0,018) y 4,5·L por debajo; 10 bits: negro 64, blanco 940.
+S-Log3: gris y blanco;Gris del 18 % en el código 420 y blanco del 90 % en el 598 (10 bits), según Sony.

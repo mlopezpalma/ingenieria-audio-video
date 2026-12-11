@@ -1,0 +1,13 @@
+anverso;reverso
+¿Qué es V(λ)?;La eficiencia luminosa fotópica: cuánto contribuye cada longitud de onda a la luminosidad. Máximo hacia 555 nm.
+¿De dónde salen los 683 lm/W?;De la definición de la candela en el SI (2019): eficacia luminosa de la radiación de 540 THz fijada en 683 lm/W.
+Lumen, candela, lux y cd/m²;Flujo total; flujo por estereorradián; flujo por m² que llega; intensidad por m² aparente que sale.
+Iluminancia de una fuente puntual;E = I·cos θ / d².
+Luminancia de una superficie mate;L = ρ·E/π.
+Intensidad de un haz uniforme;I = Φ/Ω, con Ω = 2π·(1 − cos(α/2)) para una apertura total α.
+Temperatura de color correlacionada;La del punto del locus de Planck más cercano en (u, v) de la CIE de 1960.
+Duv;Distancia con signo al locus de Planck: positiva (verdosa) por encima, negativa (magenta) por debajo.
+Mired;10⁶/T. Los filtros de conversión desplazan un número fijo de mireds.
+Ra, Rf y TLCI;CIE 13.3 (8 muestras pastel), CIE 224 y TM-30 (99 muestras), EBU Tech 3355 (modelo de cámara de televisión).
+DMX512-A en cifras;250 kb/s, 4 µs por bit, 11 bits (44 µs) por ranura, hasta 513 ranuras: unos 44 paquetes por segundo con 512 canales.
+sACN;ANSI E1.31: UDP 5568, multidifusión 239.255.alto.bajo del universo, 638 bytes de carga con 512 ranuras.

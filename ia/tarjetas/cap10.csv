@@ -1,0 +1,13 @@
+anverso;reverso
+¿Qué tensión es 0 dBu?;0,775 V eficaces: 1 mW en 600 Ω.
+Niveles de línea profesional y doméstico;+4 dBu (balanceado) y −10 dBV (no balanceado): casi 12 dB de diferencia.
+¿Qué fija EBU R 68?;Que el nivel de alineación digital esté 18 dB por debajo del máximo codificable.
+Nivel de un micrófono de sensibilidad S a L dB SPL;V = S · 20 µPa · 10 elevado a L/20.
+Ruido térmico de una resistencia;√(4 k T R B): unos −131 dBu para 150 Ω en 20 kHz a 290 K.
+¿Qué es el EIN de un previo?;El ruido equivalente de entrada, medido con 150 Ω: el ruido que puesto en la entrada daría el de la salida.
+¿Dónde se da la ganancia en una cadena?;En la primera etapa (el previo): su ruido decide el del canal.
+Suma de dos señales iguales en fase y de dos independientes;+6 dB y +3 dB.
+Ley panorámica de −3 dB;Conserva la potencia en estéreo. En mono, el centro sube 3 dB.
+Auxiliar pre-fader y post-fader;Pre para escuchas (no sigue al fader) y post para efectos (sigue al fader).
+¿Qué es una mezcla N−1?;El programa sin la voz de quien lo recibe: evita que una conexión remota se oiga con eco.
+¿Qué es un IFB?;El retorno de programa del auricular del presentador o corresponsal, que el realizador puede interrumpir para hablarle.

@@ -1,0 +1,13 @@
+anverso;reverso
+¿Qué es un proxy?;Una copia ligera del original (ProRes Proxy, H.264…) para editar con fluidez; el acabado se conforma sobre los originales.
+Conformar;Reconstruir la edición hecha con proxies sobre los archivos originales, a partir de la lista de edición, para el acabado.
+Código de tiempo drop-frame;A 29,97 cuadros/s se saltan los números 00 y 01 al empezar cada minuto, salvo los múltiplos de 10; no se pierde ninguna imagen.
+¿Cuánto se adelanta el reloj frente a un código sin saltos a 29,97?;Unos 3,6 s por hora (108 cuadros).
+¿Qué lleva una EDL CMX 3600?;Por evento: número, fuente, pista, transición y códigos de entrada y salida de fuente y de grabación.
+AAF;Formato de intercambio de proyectos de AMWA (MS-01, AAF 1.1): pistas, efectos, metadatos y referencias a los medios.
+OpenTimelineIO;Formato y biblioteca abiertos (ASWF) para describir líneas de tiempo y convertir entre programas.
+¿Cómo se dimensiona un almacenamiento compartido?;Capacidad total y ancho de banda sostenido: puestos × flujos simultáneos × tasa, más un margen.
+LTO-9;18 TB y 400 MB/s nativos por cartucho.
+Regla habitual de copias;Al menos tres copias, en dos soportes distintos, una fuera del edificio (3-2-1).
+Suma de control en la ingesta;Hash (MD5, xxHash) que demuestra que la copia es idéntica al original antes de borrar las tarjetas.
+¿Cómo se sincronizan dos cámaras sin código de tiempo común?;Por el máximo de la correlación cruzada de su sonido.

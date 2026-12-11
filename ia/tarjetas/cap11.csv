@@ -1,0 +1,13 @@
+anverso;reverso
+Curva estática de un compresor por encima del umbral;y = T + (x − T)/R, en dB.
+Diferencia entre compresor y limitador;El limitador tiene relación muy alta (∞ en teoría) y ataque muy rápido, a menudo con anticipo.
+Coeficiente de un filtro de un polo con constante τ;a = exp(−1/(τ fₛ)). Recorre el 63 % de un salto en τ y el 90 % en 2,3 τ.
+¿Por qué distorsiona un compresor rápido?;Porque su ganancia cambia dentro del periodo de la señal y modula su amplitud.
+Topología recomendada por Giannoulis et al. (2012);Alimentación directa, detector de pico con ramas en el dominio logarítmico, después de la curva estática.
+¿Para qué sirve el enlace estéreo?;Para aplicar la misma ganancia a los dos canales y que la imagen no se mueva.
+Latencia de un FIR de fase lineal de N coeficientes;(N − 1)/2 muestras.
+¿Qué publica el Audio EQ Cookbook?;Las fórmulas de los filtros bicuadráticos (paso bajo, paso alto, campana, estanterías) por transformación bilineal.
+¿Qué hace una puerta de ruido?;Atenúa un rango fijo lo que queda bajo el umbral. Necesita histéresis o mantenimiento.
+Ganancia de un peine para un T60;g = 10 elevado a −3d/T, con d el retardo.
+Estructura del reverberador de Schroeder;Peines realimentados en paralelo y pasatodos en serie.
+¿Qué sube la ganancia de compensación además de los picos?;Todo lo que está bajo el umbral: ruido de fondo, respiraciones y reverberación.

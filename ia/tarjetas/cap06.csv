@@ -1,0 +1,13 @@
+anverso;reverso
+¿Cuántos pascales son 94 dB SPL?;Aproximadamente 1 Pa (0 dB SPL = 20 µPa). Es el nivel de los calibradores acústicos.
+¿Qué diferencia hay entre dBV y dBu?;0 dBV = 1 V; 0 dBu = 0,7746 V. La misma tensión da unos 2,2 dB más en dBu.
+Diagrama polar de primer orden;P(θ) = a + (1 − a)·cos θ: a = 1 omni, 0,5 cardioide, 0,366 supercardioide, 0,25 hipercardioide, 0 figura de ocho.
+¿Dónde están los nulos de un hipercardioide?;Donde cos θ = −a/(1 − a): a unos 109° a cada lado del eje. Detrás tiene un lóbulo con polaridad invertida.
+Índice de directividad de un cardioide y de una figura de ocho;El mismo: 4,8 dB (DF = 3). El hipercardioide es el máximo de primer orden: 6,0 dB.
+¿Por qué responde a cos θ una figura de ocho?;Porque el diafragma está abierto por las dos caras y responde a la diferencia de presión, proporcional a la componente del gradiente en su eje.
+¿De dónde sale el efecto de proximidad?;Del gradiente de una onda esférica: el de una onda plana multiplicado por (1 + 1/(jkr)). Realza los graves de los direccionales cerca de la fuente.
+¿Qué técnica estéreo es compatible con mono y permite ajustar la anchura después de grabar?;MS: L = M + g·S, R = M − g·S; L + R = 2M.
+Parámetros del par ORTF;Dos cardioides a 17 cm con 110° entre sus ejes: diferencia de nivel y de tiempo.
+Primer mínimo del filtro en peine;f = 1/(2·Δt), con Δt = (d2 − d1)/c.
+Regla 3:1;El segundo micrófono, al menos tres veces más lejos de la fuente: la copia llega 9,5 dB más baja y los mínimos se quedan en unos −3,5 dB.
+¿Por qué no se usan frecuencias equiespaciadas en los inalámbricos?;Porque los productos de tercer orden 2f2 − f1 caen sobre otras portadoras.

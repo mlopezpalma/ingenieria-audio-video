@@ -1,0 +1,12 @@
+{
+ "paquetes_enviados": 5000,
+ "paquetes_recibidos": 5000,
+ "perdidos": 0,
+ "llegada_media_ms": 0.9996241900350196,
+ "desvio_p99_us": 994.5345113519578,
+ "desvio_max_us": 7687.894995091483,
+ "jitter_rfc3550_us": 23.117419963126213,
+ "carga_media_1min": 16.6005859375,
+ "llegan_tarde_3ms": 17,
+ "nota": "medida en el bucle local de un PC; depende de la máquina y de su carga: no es reproducible"
+}

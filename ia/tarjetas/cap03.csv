@@ -1,0 +1,13 @@
+anverso;reverso
+Teorema de muestreo;Una señal limitada a B Hz se reconstruye exactamente de sus muestras si fs > 2B.
+¿Dónde aparece un tono de 30 kHz muestreado a 48 kHz?;En 18 kHz (|30 − 48| kHz).
+¿Por qué el filtro antialiasing va antes del conversor?;Porque el alias, una vez muestreado, es indistinguible de una señal real.
+SNR ideal de un cuantificador de N bits;6,02·N + 1,76 dB, con un seno a fondo de escala y error uniforme.
+Potencia del error de cuantificación uniforme;Δ²/12, con Δ el paso de cuantificación.
+¿Qué consigue el dither RPDF?;Que la media del error no dependa de la señal: elimina la distorsión, pero el ruido aún se modula.
+¿Qué consigue el dither TPDF?;Que la media y la potencia del error no dependan de la señal, con 4,77 dB más de ruido.
+SNR que deja un jitter σ con un seno de frecuencia f;−20·log10(2π·f·σ) dB.
+¿Qué jitter admite un seno de 20 kHz con 16 bits?;Unos 100 ps. Con 24 bits, menos de 1 ps.
+Ganancia del sobremuestreo sin conformado de ruido;10·log10(M) dB: 3 dB por cada duplicación.
+Límite de tamaño de un WAV o BWF;2³² B = 4 GiB (4,29 GB), y lo superan RF64 (EBU Tech 3306) y BW64 (UIT-R BS.2088).
+¿Qué añade BWF a WAV?;El bloque bext: descripción, origen, referencia de tiempo y, desde la v2, sonoridad.

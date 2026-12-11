@@ -1,0 +1,13 @@
+Control de calidad técnico: entrega-v1.mov
+Resultado: RECHAZADA (5 de 12 pruebas no cumplen)
+[NO] V4 Cadencia: 30,00 cuadros/s (límite 25,00 cuadros/s)
+     Remedio: exportar a la cadencia del proyecto; no convertir de 30 a
+     25 quitando cuadros
+[NO] V6 Negro al principio: 1,03 s (límite ≤ 0,5 s)
+     Remedio: recortar el negro o justificarlo en la hoja de entrega
+[NO] A1 Frecuencia de muestreo: 44,1 kHz (límite 48 kHz)
+     Remedio: remuestrear con un filtro de calidad (soxr)
+[NO] L1 Sonoridad integrada: −10,9 LUFS (límite −23,0 LUFS ± 0,2 LU)
+     Remedio: normalizar (loudnorm en dos pasadas)
+[NO] L2 Pico verdadero: 0,4 dBTP (límite ≤ −1,0 dBTP)
+     Remedio: limitador de pico verdadero con margen

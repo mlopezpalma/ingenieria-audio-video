@@ -1,0 +1,16 @@
+anverso;reverso
+¿Qué fija AES67 y qué no fija?;Fija el transporte (RTP/UDP/IP), el formato (L16 o L24, 48 kHz, 1 ms, 1–8 canales como mínimo común), el reloj (PTP) y la descripción (SDP). No fija el descubrimiento ni la gestión de conexiones.
+¿Qué es ST 2110-30 respecto a AES67?;Esencialmente AES67 con el reloj y las marcas de tiempo de la familia ST 2110 (PTP con el perfil ST 2059-2). Su nivel A equivale a AES67. Versión vigente: ST 2110-30:2025.
+¿Para qué sirve ST 2110-31?;Para llevar tramas AES3 bit a bit, sin interpretar: audio no PCM como Dolby E.
+Muestras por canal en un paquete de 1 ms a 48 kHz;48 (y 6 con 125 µs).
+Cabeceras de un paquete AES67 en el cable;RTP 12 B + UDP 8 B + IPv4 20 B + Ethernet 18 B (con FCS) + preámbulo y separación 20 B = 78 B.
+Límite de tamaño UDP de ST 2110-10;1460 octetos, contando la cabecera UDP y la RTP.
+Niveles A, B y C de ST 2110-30 (emisores);A: 48 kHz, 1 ms, 1–8 canales. B: 48 kHz, 125 µs, 1–8. C: 48 kHz, 125 µs, hasta 64.
+Desfase y retardo PTP con t1…t4;θ = [(t2 − t1) − (t4 − t3)]/2; d = [(t2 − t1) + (t4 − t3)]/2, suponiendo el camino simétrico.
+Error de una asimetría en PTP;La mitad de la diferencia entre ida y vuelta. PTP no puede verlo.
+Reloj transparente frente a reloj de frontera;El transparente mide el tiempo de residencia de cada mensaje y lo anota en el campo de corrección; el de frontera es esclavo hacia el maestro y maestro hacia los demás.
+Perfil ST 2059-2:2021 por defecto;Dominio 127; Sync cada 1/8 s; Announce cada 1 s; frecuencia del gran maestro dentro de ±5 ppm.
+Perfil de medios de AES67: dominio por defecto;0.
+¿Qué es el desfase de enlace (link offset)?;El retardo fijo entre el instante de muestreo (marca de tiempo) y la reproducción en el receptor. Debe cubrir el paquete, la emisión y la variación de la red.
+Marcado DSCP que recomienda AES67;EF (46) para el reloj PTP, AF41 (34) para el audio, DF (0) para el resto.
+¿Qué hace SMPTE ST 2022-7?;Envía copias idénticas por dos redes y reconstruye el flujo tomando cada paquete de la que llegue primero: conmutación sin cortes.

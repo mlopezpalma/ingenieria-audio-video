@@ -1,0 +1,11 @@
+anverso;reverso
+Objetivo de sonoridad de EBU R 128 (V5, 2023);−23,0 LUFS, ±0,2 LU de tolerancia de medida en control de calidad y ±1,0 LU solo en directo.
+Pico verdadero máximo de R 128;−1 dBTP en producción.
+Tolerancia de medida en control de calidad (R 128);±0,2 LU.
+Fórmula de Sabine;T = 0,161 V / A, con V en m³ y A en m² de absorción equivalente.
+¿Qué es una especificación de entrega?;La lista de formato, cadencia, audio, sonoridad y metadatos que exige quien recibe el programa; se lee antes de rodar.
+¿Por qué dos pasadas de loudnorm?;La primera mide; la segunda aplica una ganancia lineal si el pico y el LRA lo permiten.
+Subida para un directo por SRT;(vídeo + audio) × (1 + sobrecarga) × envíos × margen.
+ProRes 422 HQ 1080p25;184 Mb/s de tasa objetivo (libro blanco de Apple): unos 83 GB por hora y cámara.
+Regla de las copias;Original y copias en soportes distintos, y una fuera del estudio.
+Cámaras web a 30p y entrega a 25p;Quitar uno de cada seis cuadros da saltos: hay que fijar la cadencia antes de rodar.

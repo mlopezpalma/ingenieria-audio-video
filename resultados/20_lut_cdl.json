@@ -1,0 +1,70 @@
+{
+ "grado": {
+  "pendiente": [
+   1.1,
+   1.0,
+   0.9
+  ],
+  "desplazamiento": [
+   0.02,
+   0.0,
+   -0.01
+  ],
+  "potencia": [
+   0.9,
+   1.0,
+   1.1
+  ],
+  "saturacion": 1.2
+ },
+ "errores": {
+  "17_trilineal": {
+   "de_medio": 0.1263616925984214,
+   "de_max": 2.817834617426413,
+   "de_p99": 1.8371611376719654,
+   "codigos_max": 23.228658793335335
+  },
+  "17_tetraedrica": {
+   "de_medio": 0.1171649024522563,
+   "de_max": 2.7780864846746063,
+   "de_p99": 1.7504400886915612,
+   "codigos_max": 22.91684849945586
+  },
+  "33_trilineal": {
+   "de_medio": 0.030149046708645905,
+   "de_max": 1.3327449548199273,
+   "de_p99": 0.7394086706011656,
+   "codigos_max": 12.004352106626545
+  },
+  "33_tetraedrica": {
+   "de_medio": 0.027871766323420564,
+   "de_max": 1.3175641178308801,
+   "de_p99": 0.6940760085822644,
+   "codigos_max": 11.636774696377481
+  },
+  "65_trilineal": {
+   "de_medio": 0.007461330858773824,
+   "de_max": 0.6650843305155169,
+   "de_p99": 0.2747239231777035,
+   "codigos_max": 6.2815170463917225
+  },
+  "65_tetraedrica": {
+   "de_medio": 0.006883617043392934,
+   "de_max": 0.658766010544148,
+   "de_p99": 0.2543290825355124,
+   "codigos_max": 6.0478236306763
+  }
+ },
+ "recortes_carta": 0.041666666666666664,
+ "ffmpeg": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers",
+ "ffmpeg_trilinear": {
+  "vs_python_codigos_max": 0.015601120681386638,
+  "vs_exacta_codigos_max": 0.2919703781123003,
+  "de_max": 0.026145760194363012
+ },
+ "ffmpeg_tetrahedral": {
+  "vs_python_codigos_max": 0.015601120681415032,
+  "vs_exacta_codigos_max": 0.2919703781123003,
+  "de_max": 0.026145760194363012
+ }
+}

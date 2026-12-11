@@ -1,0 +1,13 @@
+anverso;reverso
+¿Qué recomendación define PQ y HLG?;UIT-R BT.2100-3 (02/2025). PQ también en SMPTE ST 2084:2014 y HLG en ARIB STD-B67.
+¿PQ es absoluta o relativa?;Absoluta: cada valor de señal es una luminancia en cd/m², de 0 a 10 000.
+¿HLG es absoluta o relativa?;Relativa a la escena: cada pantalla aplica un OOTF según su pico.
+Gamma del sistema de HLG a 1000 cd/m²;1,2. En general, 1,2 + 0,42·log10(Lw/1000).
+Blanco de referencia HDR (BT.2408);203 cd/m²: 58 % de la señal PQ y 75 % de la HLG.
+¿Dónde van los gráficos SDR en un programa HDR?;En el blanco de referencia, 203 cd/m², no en el pico.
+¿Qué es MaxCLL?;El mayor max(R, G, B) de todos los píxeles del programa, en cd/m² (CTA-861.3-A).
+¿Qué es MaxFALL?;El máximo, entre los cuadros, de la media de max(R, G, B) de cada cuadro (CTA-861.3-A).
+¿Qué describe SMPTE ST 2086?;El volumen de color del monitor de masterización: primarios, blanco y luminancias máxima y mínima.
+Metadatos dinámicos de Dolby Vision y HDR10+;SMPTE ST 2094-10 y ST 2094-40.
+¿Qué mide ΔE ITP?;Diferencias de color en ICtCp (BT.2124): 1 es una diferencia que puede ser apenas perceptible.
+¿Por qué no basta con estirar la curva SDR?;Con 10 bits deja escalones visibles en las sombras y malgasta códigos en los brillos.

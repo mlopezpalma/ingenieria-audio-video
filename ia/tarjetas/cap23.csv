@@ -1,0 +1,13 @@
+anverso;reverso
+¿Qué es una lista de emisión?;La secuencia de eventos de un canal (programas, bloques, autopromociones, directos) con hora, duración, fuente y eventos secundarios (logotipo, subtítulos, audiodescripción).
+Ponderación K de BS.1770;Un estante que realza unos 4 dB los agudos (efecto de la cabeza) y un paso alto (RLB) que atenúa los graves.
+Fórmula de la sonoridad de BS.1770;L = −0,691 + 10·log10(Σ Gi·zi), con zi la media cuadrática filtrada de cada canal y Gi = 1 o 1,41 en los envolventes.
+Puertas de la sonoridad integrada;Absoluta a −70 LUFS y relativa a 10 LU por debajo de la media de los bloques que superan la absoluta; bloques de 400 ms con solape del 75 %.
+Ventanas de la sonoridad momentánea y de corto plazo;400 ms y 3 s, sin puerta (EBU Tech 3341).
+Objetivo de EBU R 128;−23,0 LUFS de integrada y −1 dBTP de pico verdadero máximo.
+Límites de R 128 s1 para anuncios;−23,0 LUFS de integrada, −18,0 LUFS de corto plazo máximo y −1 dBTP de pico verdadero.
+Sonoridad de los programas de la TDT en España;−23,0 LUFS ± 1,0 LU (Real Decreto 250/2025, arts. 10 y 11).
+Artículo 121.4 de la Ley 13/2022;El nivel sonoro de la publicidad no puede superar el nivel medio del programa que la precede.
+Límites de publicidad del artículo 137.1 de la Ley 13/2022;144 min entre las 6:00 y las 18:00 y 72 min entre las 18:00 y las 24:00.
+¿Por qué un pico de muestra no basta?;Porque la señal reconstruida entre muestras puede superarlo; el pico verdadero se estima con sobremuestreo.
+Disponibilidad de dos cadenas independientes en paralelo;1 − (1 − A)²: con A = 99,9 %, unos 31,5 s de parada al año frente a 8,76 h de una sola.

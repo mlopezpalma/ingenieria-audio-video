@@ -1,0 +1,312 @@
+{
+ "ffmpeg": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers",
+ "segundos": 12,
+ "especificacion": {
+  "nombre": "Especificación de entrega del proyecto integrador (inventada, al estilo de las cadenas)",
+  "contenedor": "mov",
+  "codec_video": "prores",
+  "perfil_video": "HQ",
+  "ancho": 1920,
+  "alto": 1080,
+  "fps": 25,
+  "pix_fmt": "yuv422p10le",
+  "negro_max_s": 0.5,
+  "fs": 48000,
+  "canales": 2,
+  "codec_audio": "pcm_s24le",
+  "sonoridad_lufs": -23.0,
+  "tolerancia_lu": 0.2,
+  "pico_dbtp": -1.0,
+  "coherencia_lu": 0.2,
+  "fuentes": "EBU R 128 V5 (2023): -23,0 LUFS ± 0,2 LU (control de calidad; ±1,0 LU solo en directo), ≤ -1 dBTP; AES5-2018: 48 kHz"
+ },
+ "loudnorm_primera_pasada": {
+  "input_i": -10.93,
+  "input_tp": 0.52,
+  "input_lra": 11.9
+ },
+ "v1": {
+  "medidas": {
+   "formato": "mov,mp4,m4a,3gp,3g2,mj2",
+   "duracion_s": 12.0,
+   "video": {
+    "codec": "prores",
+    "perfil": "HQ",
+    "ancho": 1920,
+    "alto": 1080,
+    "fps": "30/1",
+    "pix_fmt": "yuv422p10le"
+   },
+   "audio": {
+    "codec": "pcm_s24le",
+    "fs": 44100,
+    "canales": 2
+   },
+   "sonoridad": {
+    "I": -10.9,
+    "LRA": 12.1,
+    "TP": 0.4,
+    "I_python": -10.924893373158659,
+    "TP_python": 0.436723333442106
+   },
+   "negro_inicial_s": 1.03333
+  },
+  "pruebas": [
+   {
+    "id": "V1",
+    "que": "Contenedor",
+    "medido": "mov,mp4,m4a,3gp,3g2,mj2",
+    "limite": "mov",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "reempaquetar sin recodificar (-c copy)"
+   },
+   {
+    "id": "V2",
+    "que": "Códec de vídeo",
+    "medido": "prores (HQ)",
+    "limite": "prores (HQ)",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "recodificar desde el máster"
+   },
+   {
+    "id": "V3",
+    "que": "Resolución",
+    "medido": "1920 × 1080",
+    "limite": "1920 × 1080",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "reescalar o exportar de nuevo"
+   },
+   {
+    "id": "V4",
+    "que": "Cadencia",
+    "medido": "30,00 cuadros/s",
+    "limite": "25,00 cuadros/s",
+    "ok": false,
+    "fuente": "especificación",
+    "remedio": "exportar a la cadencia del proyecto; no convertir de 30 a 25 quitando cuadros"
+   },
+   {
+    "id": "V5",
+    "que": "Submuestreo y bits",
+    "medido": "yuv422p10le",
+    "limite": "yuv422p10le",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "exportar en 4:2:2 de 10 bits"
+   },
+   {
+    "id": "V6",
+    "que": "Negro al principio",
+    "medido": "1,03 s",
+    "limite": "≤ 0,5 s",
+    "ok": false,
+    "fuente": "especificación",
+    "remedio": "recortar el negro o justificarlo en la hoja de entrega"
+   },
+   {
+    "id": "A1",
+    "que": "Frecuencia de muestreo",
+    "medido": "44,1 kHz",
+    "limite": "48 kHz",
+    "ok": false,
+    "fuente": "AES5-2018 y especificación",
+    "remedio": "remuestrear con un filtro de calidad (soxr)"
+   },
+   {
+    "id": "A2",
+    "que": "Canales",
+    "medido": "2",
+    "limite": "2",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "mezclar o repartir a estéreo"
+   },
+   {
+    "id": "A3",
+    "que": "Formato de audio",
+    "medido": "pcm_s24le",
+    "limite": "pcm_s24le",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "exportar PCM de 24 bits"
+   },
+   {
+    "id": "L1",
+    "que": "Sonoridad integrada",
+    "medido": "−10,9 LUFS",
+    "limite": "−23,0 LUFS ± 0,2 LU",
+    "ok": false,
+    "fuente": "EBU R 128 (2023)",
+    "remedio": "normalizar (loudnorm en dos pasadas)"
+   },
+   {
+    "id": "L2",
+    "que": "Pico verdadero",
+    "medido": "0,4 dBTP",
+    "limite": "≤ −1,0 dBTP",
+    "ok": false,
+    "fuente": "EBU R 128 (2023)",
+    "remedio": "limitador de pico verdadero con margen"
+   },
+   {
+    "id": "L3",
+    "que": "Coherencia de los dos medidores",
+    "medido": "0,02 LU",
+    "limite": "≤ 0,2 LU",
+    "ok": true,
+    "fuente": "EBU R 128 (tolerancia de medida)",
+    "remedio": "revisar el medidor antes de decidir"
+   }
+  ],
+  "fallos": [
+   "V4",
+   "V6",
+   "A1",
+   "L1",
+   "L2"
+  ],
+  "informe": "Control de calidad técnico: entrega-v1.mov\nResultado: RECHAZADA (5 de 12 pruebas no cumplen)\n\n[OK ] V1 Contenedor: mov,mp4,m4a,3gp,3g2,mj2 (límite mov; especificación)\n[OK ] V2 Códec de vídeo: prores (HQ) (límite prores (HQ); especificación)\n[OK ] V3 Resolución: 1920 × 1080 (límite 1920 × 1080; especificación)\n[NO ] V4 Cadencia: 30,00 cuadros/s (límite 25,00 cuadros/s; especificación)\n      Remedio: exportar a la cadencia del proyecto; no convertir de 30 a 25 quitando cuadros\n[OK ] V5 Submuestreo y bits: yuv422p10le (límite yuv422p10le; especificación)\n[NO ] V6 Negro al principio: 1,03 s (límite ≤ 0,5 s; especificación)\n      Remedio: recortar el negro o justificarlo en la hoja de entrega\n[NO ] A1 Frecuencia de muestreo: 44,1 kHz (límite 48 kHz; AES5-2018 y especificación)\n      Remedio: remuestrear con un filtro de calidad (soxr)\n[OK ] A2 Canales: 2 (límite 2; especificación)\n[OK ] A3 Formato de audio: pcm_s24le (límite pcm_s24le; especificación)\n[NO ] L1 Sonoridad integrada: −10,9 LUFS (límite −23,0 LUFS ± 0,2 LU; EBU R 128 (2023))\n      Remedio: normalizar (loudnorm en dos pasadas)\n[NO ] L2 Pico verdadero: 0,4 dBTP (límite ≤ −1,0 dBTP; EBU R 128 (2023))\n      Remedio: limitador de pico verdadero con margen\n[OK ] L3 Coherencia de los dos medidores: 0,02 LU (límite ≤ 0,2 LU; EBU R 128 (tolerancia de medida))"
+ },
+ "v2": {
+  "medidas": {
+   "formato": "mov,mp4,m4a,3gp,3g2,mj2",
+   "duracion_s": 12.0,
+   "video": {
+    "codec": "prores",
+    "perfil": "HQ",
+    "ancho": 1920,
+    "alto": 1080,
+    "fps": "25/1",
+    "pix_fmt": "yuv422p10le"
+   },
+   "audio": {
+    "codec": "pcm_s24le",
+    "fs": 48000,
+    "canales": 2
+   },
+   "sonoridad": {
+    "I": -23.0,
+    "LRA": 9.1,
+    "TP": -10.2,
+    "I_python": -22.980621758427652,
+    "TP_python": -10.206548918615441
+   },
+   "negro_inicial_s": 0.0
+  },
+  "pruebas": [
+   {
+    "id": "V1",
+    "que": "Contenedor",
+    "medido": "mov,mp4,m4a,3gp,3g2,mj2",
+    "limite": "mov",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "reempaquetar sin recodificar (-c copy)"
+   },
+   {
+    "id": "V2",
+    "que": "Códec de vídeo",
+    "medido": "prores (HQ)",
+    "limite": "prores (HQ)",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "recodificar desde el máster"
+   },
+   {
+    "id": "V3",
+    "que": "Resolución",
+    "medido": "1920 × 1080",
+    "limite": "1920 × 1080",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "reescalar o exportar de nuevo"
+   },
+   {
+    "id": "V4",
+    "que": "Cadencia",
+    "medido": "25,00 cuadros/s",
+    "limite": "25,00 cuadros/s",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "exportar a la cadencia del proyecto; no convertir de 30 a 25 quitando cuadros"
+   },
+   {
+    "id": "V5",
+    "que": "Submuestreo y bits",
+    "medido": "yuv422p10le",
+    "limite": "yuv422p10le",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "exportar en 4:2:2 de 10 bits"
+   },
+   {
+    "id": "V6",
+    "que": "Negro al principio",
+    "medido": "0,00 s",
+    "limite": "≤ 0,5 s",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "recortar el negro o justificarlo en la hoja de entrega"
+   },
+   {
+    "id": "A1",
+    "que": "Frecuencia de muestreo",
+    "medido": "48,0 kHz",
+    "limite": "48 kHz",
+    "ok": true,
+    "fuente": "AES5-2018 y especificación",
+    "remedio": "remuestrear con un filtro de calidad (soxr)"
+   },
+   {
+    "id": "A2",
+    "que": "Canales",
+    "medido": "2",
+    "limite": "2",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "mezclar o repartir a estéreo"
+   },
+   {
+    "id": "A3",
+    "que": "Formato de audio",
+    "medido": "pcm_s24le",
+    "limite": "pcm_s24le",
+    "ok": true,
+    "fuente": "especificación",
+    "remedio": "exportar PCM de 24 bits"
+   },
+   {
+    "id": "L1",
+    "que": "Sonoridad integrada",
+    "medido": "−23,0 LUFS",
+    "limite": "−23,0 LUFS ± 0,2 LU",
+    "ok": true,
+    "fuente": "EBU R 128 (2023)",
+    "remedio": "normalizar (loudnorm en dos pasadas)"
+   },
+   {
+    "id": "L2",
+    "que": "Pico verdadero",
+    "medido": "−10,2 dBTP",
+    "limite": "≤ −1,0 dBTP",
+    "ok": true,
+    "fuente": "EBU R 128 (2023)",
+    "remedio": "limitador de pico verdadero con margen"
+   },
+   {
+    "id": "L3",
+    "que": "Coherencia de los dos medidores",
+    "medido": "0,02 LU",
+    "limite": "≤ 0,2 LU",
+    "ok": true,
+    "fuente": "EBU R 128 (tolerancia de medida)",
+    "remedio": "revisar el medidor antes de decidir"
+   }
+  ],
+  "fallos": [],
+  "informe": "Control de calidad técnico: entrega-v2.mov\nResultado: ACEPTADA (0 de 12 pruebas no cumplen)\n\n[OK ] V1 Contenedor: mov,mp4,m4a,3gp,3g2,mj2 (límite mov; especificación)\n[OK ] V2 Códec de vídeo: prores (HQ) (límite prores (HQ); especificación)\n[OK ] V3 Resolución: 1920 × 1080 (límite 1920 × 1080; especificación)\n[OK ] V4 Cadencia: 25,00 cuadros/s (límite 25,00 cuadros/s; especificación)\n[OK ] V5 Submuestreo y bits: yuv422p10le (límite yuv422p10le; especificación)\n[OK ] V6 Negro al principio: 0,00 s (límite ≤ 0,5 s; especificación)\n[OK ] A1 Frecuencia de muestreo: 48,0 kHz (límite 48 kHz; AES5-2018 y especificación)\n[OK ] A2 Canales: 2 (límite 2; especificación)\n[OK ] A3 Formato de audio: pcm_s24le (límite pcm_s24le; especificación)\n[OK ] L1 Sonoridad integrada: −23,0 LUFS (límite −23,0 LUFS ± 0,2 LU; EBU R 128 (2023))\n[OK ] L2 Pico verdadero: −10,2 dBTP (límite ≤ −1,0 dBTP; EBU R 128 (2023))\n[OK ] L3 Coherencia de los dos medidores: 0,02 LU (límite ≤ 0,2 LU; EBU R 128 (tolerancia de medida))"
+ }
+}

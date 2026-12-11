@@ -1,0 +1,15 @@
+anverso;reverso
+Tres indicios de localización;ITD (frecuencias bajas), ILD (frecuencias altas) y filtrado del pabellón (delante-detrás y altura).
+Fórmula de Woodworth;ITD = (a/c)(θ + sen θ): cabeza esférica rígida, fuente lejana; unos 656 µs a 90° con a = 8,75 cm.
+Cono de confusión;Direcciones simétricas respecto del eje de los oídos (30° y 150°) dan la misma ITD e ILD; se distinguen con el pabellón o girando la cabeza.
+Notación de BS.2051-3;Altavoces arriba + capa media + abajo (U+M+B), y etiquetas como M+030 o U−135 (acimut positivo a la izquierda).
+Sistema B y sistema J de BS.2051-3;B: 0+5+0, el 5.1 de BS.775. J: 4+7+0, el «7.1.4».
+Audio por canales, objetos y escenas;Canales: una señal por altavoz. Objetos: señales con metadatos que un renderizador coloca. Escenas: el campo sonoro en ambisonics.
+ADM;Modelo de definición de audio, UIT-R BS.2076-3 (2025): metadatos XML de canales, objetos y escenas. Renderizador de referencia: BS.2127-1.
+Canales de ambisonics de orden N;(N + 1)² en 3D; 2N + 1 en el plano.
+ambiX;Orden ACN (W, Y, Z, X…) y normalización SN3D.
+VBAP;p ∝ g1 l1 + g2 l2, con g1² + g2² = 1 (Pulkki, 1997). En 3D, tríos de altavoces.
+Vectores de Gerzon;rV = Σ g u / Σ g (frecuencias bajas); rE = Σ g² u / Σ g² (medias y altas); |rE| mide la nitidez.
+Decodificador max-rE;Pondera el orden m con cos(m·π/(2N+2)) en el plano: máxima nitidez a cambio de algo de rV.
+HRTF y SOFA;Función de transferencia de la cabeza; se intercambian en archivos SOFA (AES69-2022).
+Emisión de nueva generación;MPEG-H 3D Audio (ISO/IEC 23008-3:2026) y AC-4 (ETSI TS 103 190-1 y -2): canales, objetos, escenas y personalización.

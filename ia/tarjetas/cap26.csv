@@ -1,0 +1,13 @@
+anverso;reverso
+WER;(S + D + I)/N: sustituciones, borrados e inserciones sobre las palabras de la referencia. Puede pasar del 100 %.
+Palabras bien reconocidas;N − S − D (las inserciones no cuentan).
+¿Por qué normalizar antes de medir la WER?;Para no contar como errores «40» frente a «cuarenta», mayúsculas o puntuación; hay que decir la normalización usada.
+CER;Tasa de error de caracteres: la misma alineación con caracteres; útil con nombres propios y lenguas sin espacios.
+SI-SDR;Relación señal a distorsión invariante a la escala: proyecta la estimación sobre la referencia y compara lo proyectado con el resto.
+¿Qué datos entrenaron Whisper?;680 000 h de audio con supervisión débil, multilingüe y multitarea (Radford et al., arXiv:2212.04356).
+Licencia de Whisper y de faster-whisper;MIT (código y pesos de Whisper; faster-whisper reimplementa sobre CTranslate2).
+Ultrasuplantación;Contenido de imagen, audio o vídeo generado o manipulado por IA que se asemeja a personas, lugares o sucesos reales y puede hacer creer que es auténtico (Reglamento (UE) 2024/1689, art. 3.60).
+Obligación del art. 50.4 del Reglamento de IA;Quien despliega el sistema revela que la ultrasuplantación es artificial.
+Obligación del art. 50.2;El proveedor marca la salida sintética en formato legible por máquina.
+Voz y publicidad en España;LO 1/1982, art. 7.6: usar la voz o la imagen con fines publicitarios sin consentimiento expreso es intromisión ilegítima.
+Datos biométricos;RGPD art. 4.14; tratados para identificar de forma unívoca son categoría especial (art. 9).
